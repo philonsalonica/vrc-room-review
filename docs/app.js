@@ -42,6 +42,21 @@
     }[c]));
   }
 
+  /**
+   * href / img src に入れてよいURLかを検証する。https:// 以外（javascript: や data: 等）は
+   * 空文字にして、リンクや画像を出さない。data.json が改ざん・誤入力されていても
+   * クリックでスクリプトが走らないようにするための、サイト側の二重の防御。
+   */
+  function safeUrl(value) {
+    if (!value) return "";
+    try {
+      const u = new URL(String(value));
+      return u.protocol === "https:" ? u.href : "";
+    } catch (_) {
+      return "";
+    }
+  }
+
   async function loadData() {
     try {
       const res = await fetch("data.json", { cache: "no-store" });
@@ -169,12 +184,21 @@
       .map((t) => `<span class="tag">${escapeHtml(t)}</span>`)
       .join("");
 
-    const thumb = w.thumbnailUrl
-      ? `<div class="card__thumb" style="background-image:url('${escapeHtml(w.thumbnailUrl)}')"></div>`
+    // サムネイルはCSSのurl()ではなく<img>で表示する。
+    // CSSのurl('...')の中ではHTMLエスケープ(&#39;)が効かず、引用符で抜け出せてしまうため。
+    const thumbUrl = safeUrl(w.thumbnailUrl);
+    const thumb = thumbUrl
+      ? `<div class="card__thumb"><img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(w.name || "ワールド")}のサムネイル" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
       : `<div class="card__thumb card__thumb--empty">画像なし</div>`;
 
-    const reviewBtn = w.reviewVideoUrl
-      ? `<a class="btn" href="${escapeHtml(w.reviewVideoUrl)}" target="_blank" rel="noopener">レビュー動画を見る</a>`
+    const reviewUrl = safeUrl(w.reviewVideoUrl);
+    const reviewBtn = reviewUrl
+      ? `<a class="btn" href="${escapeHtml(reviewUrl)}" target="_blank" rel="noopener noreferrer">レビュー動画を見る</a>`
+      : "";
+
+    const worldUrl = safeUrl(w.worldUrl);
+    const worldBtn = worldUrl
+      ? `<a class="btn btn--primary" href="${escapeHtml(worldUrl)}" target="_blank" rel="noopener noreferrer">VRChatで見る</a>`
       : "";
 
     return `
@@ -196,7 +220,7 @@
           ${tagsHtml ? `<div class="card__tags">${tagsHtml}</div>` : ""}
 
           <div class="card__footer">
-            <a class="btn btn--primary" href="${escapeHtml(w.worldUrl)}" target="_blank" rel="noopener">VRChatで見る</a>
+            ${worldBtn}
             ${reviewBtn}
           </div>
         </div>
