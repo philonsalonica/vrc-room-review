@@ -1,3 +1,18 @@
 {
- "worlds": {}
+ "worlds": {
+  "wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75": [
+   {
+    "src": "shots/wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75/6e2af1b1e53a.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75/d00865e1741b.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   }
+  ]
+ }
 }
