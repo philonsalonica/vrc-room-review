@@ -1,22 +1,28 @@
 {
-  "generatedAt": "2026-12-07T03:08:24+00:00",
-  "count": 1,
+  "generatedAt": "2026-12-08T00:31:57+00:00",
+  "count": 3,
   "listings": [
     {
       "id": "2",
       "worldUrl": "https://vrchat.com/home/world/wrld_42af1ca2-157c-4a88-b87f-1ac32cbea539",
       "name": "Digitown Loft",
-      "authorName": "不明（要調査）",
-      "authorId": "",
+      "authorName": "hdorriker",
+      "authorId": "usr_29e7e24a-ae97-4fdb-ac7e-fa24a2846189",
       "tags": [
-        "chill",
-        "room",
-        "loft"
+        "author_tag_chill",
+        "author_tag_hangout",
+        "author_tag_retro",
+        "author_tag_night",
+        "author_tag_city",
+        "system_approved"
       ],
-      "description": "",
-      "capacity": "最大32人",
-      "recommendedCapacity": "",
-      "platform": [],
+      "description": "Another one of those ＂chill rooms＂ featuring a cursed pool table‚ an angry neighbor‚ a performative shower and also there's some Digimon apparently․ You can go outside to the street below․ Featuring the city from Hokyl Night․",
+      "capacity": "32",
+      "recommendedCapacity": "16",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
       "layoutType": "ロフト風ワンルーム",
       "mood": "casual/chill",
       "facilities": [
@@ -25,11 +31,97 @@
         "通り(屋外)"
       ],
       "gimmick": "隣人NPC演出, Digimon要素の言及あり",
-      "visits": 18216,
-      "favorites": 612,
-      "publicationDate": "",
-      "updatedDate": "",
-      "thumbnailUrl": "",
+      "visits": 35264,
+      "favorites": 798,
+      "publicationDate": "2024-09-10",
+      "updatedDate": "2024-09-10",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_379a3360-e6f0-4574-a75e-b5c823b19c78/4/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "3",
+      "worldUrl": "https://vrchat.com/home/world/wrld_1b482eca-bede-4de8-88a8-bbb6ca7e24cd",
+      "name": "Sovren's Chill home",
+      "authorName": "sovren",
+      "authorId": "usr_a0d92a42-b584-42ac-b9f0-41367d00487a",
+      "tags": [
+        "author_tag_sleep",
+        "author_tag_8ball",
+        "author_tag_videoplayer",
+        "author_tag_games",
+        "author_tag_drink",
+        "system_approved",
+        "system_monetized_world",
+        "admin_vrrat_community_takeover",
+        "admin_ios_category",
+        "admin_spotlight_mobile"
+      ],
+      "description": "It's just a small world packed with stuff to do in a comfy atmosphere․ There is a video player‚ there is beer pong‚ there is a pool table as well as never have i ever outside‚ and there are a few drink games indoors as well and you can find a privet room to get away from the crowds․ i hope you will find it nice to relax in and have a good day or night there․ Kind regards‚ Sovren․",
+      "capacity": "80",
+      "recommendedCapacity": "40",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "住居というよりたまり場空間",
+      "mood": "casual/party",
+      "facilities": [
+        "ビリヤード",
+        "ビデオプレイヤー",
+        "プライベートルーム"
+      ],
+      "gimmick": "ドリンクゲーム等",
+      "visits": 25308861,
+      "favorites": 248702,
+      "publicationDate": "2021-04-14",
+      "updatedDate": "2026-12-01",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_3e1aeff6-18bb-4309-923d-924f689160da/35/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "2361",
+      "worldUrl": "https://vrchat.com/home/world/wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75",
+      "name": "OFF⁄RECO",
+      "authorName": "縛（ふぅ_FU）",
+      "authorId": "usr_1ecf6e24-65e8-4086-8020-a8880004df99",
+      "tags": [
+        "author_tag_chill",
+        "author_tag_sleep",
+        "author_tag_hangout",
+        "author_tag_work",
+        "author_tag_vrc_light_volumes",
+        "system_approved"
+      ],
+      "description": "少人数での作業／睡眠／くつろぎに。タグマーカー、ハンドメニュー、YamaPlayer、ベッドミラー、ナイトモード、QvPen、imagePad、UMoffPen、寝室の音声棲み分け完備。【2025⁄05⁄23】VRC Light Volumesに対応、SDK3․8․0に引き上げ、ベッド周りのギミック換装",
+      "capacity": "6",
+      "recommendedCapacity": "4",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "2R（リビング 約11.6畳（18.8㎡）／寝室 約6.2畳（10.08㎡）・実測目安）",
+      "mood": "モダン、ミニマル",
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "動画プレイヤー",
+        "ミラー",
+        "ペン",
+        "ImagePad",
+        "コミュニケーションタグ"
+      ],
+      "gimmick": "ミラー切替",
+      "visits": 243646,
+      "favorites": 4142,
+      "publicationDate": "2024-06-29",
+      "updatedDate": "2025-10-25",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_cb1b2277-2e3c-405c-8ce7-09ace0146ade/5/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
       "status": "調査済"
