@@ -25,12 +25,22 @@
 
     <div class="filter-group">
       <label class="filter-group__label" for="search-input">キーワード</label>
-      <input id="search-input" class="search-input" type="text" placeholder="ワールド名・作者名・概要から検索">
+      <input id="search-input" class="search-input" type="text" placeholder="ワールド名・作者名・設備などから検索">
     </div>
 
-    <div class="filter-group">
-      <span class="filter-group__label">タグ</span>
-      <div class="chip-list" id="tag-filter"></div>
+    <div class="filter-group" id="layout-group">
+      <span class="filter-group__label">間取り</span>
+      <div class="chip-list" id="layout-filter"></div>
+    </div>
+
+    <div class="filter-group" id="mood-group">
+      <span class="filter-group__label">雰囲気</span>
+      <div class="chip-list" id="mood-filter"></div>
+    </div>
+
+    <div class="filter-group" id="facility-group">
+      <span class="filter-group__label">設備 <span class="filter-group__hint">（選んだものがすべてある）</span></span>
+      <div class="chip-list" id="facility-filter"></div>
     </div>
 
     <div class="filter-group">

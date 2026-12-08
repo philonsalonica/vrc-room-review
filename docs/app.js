@@ -8,7 +8,9 @@
 
   const state = {
     all: [],
-    tags: new Set(),
+    layouts: new Set(),
+    moods: new Set(),
+    facilities: new Set(),
     platforms: new Set(),
     query: "",
     capacityMax: null,
@@ -20,7 +22,12 @@
     resultCount: document.getElementById("result-count"),
     emptyState: document.getElementById("empty-state"),
     dataNotice: document.getElementById("data-notice"),
-    tagFilter: document.getElementById("tag-filter"),
+    layoutFilter: document.getElementById("layout-filter"),
+    moodFilter: document.getElementById("mood-filter"),
+    facilityFilter: document.getElementById("facility-filter"),
+    layoutGroup: document.getElementById("layout-group"),
+    moodGroup: document.getElementById("mood-group"),
+    facilityGroup: document.getElementById("facility-group"),
     platformFilter: document.getElementById("platform-filter"),
     searchInput: document.getElementById("search-input"),
     capacityMax: document.getElementById("capacity-max"),
@@ -78,18 +85,29 @@
     render();
   }
 
+  /** 選択肢を集めてチップを並べる。選択肢が無いグループは丸ごと隠す */
+  function fillChips(container, group, values, selectedSet) {
+    container.innerHTML = "";
+    const sorted = [...values].sort((a, b) => a.localeCompare(b, "ja"));
+    sorted.forEach((v) => container.appendChild(makeChip(v, selectedSet, () => render())));
+    if (group) group.hidden = sorted.length === 0;
+  }
+
   function buildFilterOptions() {
-    const tagSet = new Set();
+    const layoutSet = new Set();
+    const moodSet = new Set();
+    const facilitySet = new Set();
     const platformSet = new Set();
     state.all.forEach((w) => {
-      (w.tags || []).forEach((t) => tagSet.add(t));
+      if (w.layoutCategory) layoutSet.add(w.layoutCategory);
+      (w.moods || []).forEach((m) => moodSet.add(m));
+      (w.facilities || []).forEach((f) => facilitySet.add(f));
       (w.platform || []).forEach((p) => platformSet.add(p));
     });
 
-    els.tagFilter.innerHTML = "";
-    [...tagSet].sort().forEach((tag) => {
-      els.tagFilter.appendChild(makeChip(tag, state.tags, () => render()));
-    });
+    fillChips(els.layoutFilter, els.layoutGroup, layoutSet, state.layouts);
+    fillChips(els.moodFilter, els.moodGroup, moodSet, state.moods);
+    fillChips(els.facilityFilter, els.facilityGroup, facilitySet, state.facilities);
 
     els.platformFilter.innerHTML = "";
     [...platformSet].sort().forEach((p) => {
@@ -121,15 +139,19 @@
 
     return state.all.filter((w) => {
       if (q) {
-        const haystack = [w.name, w.authorName, w.description, w.mood]
+        const haystack = [w.name, w.authorName, w.description, w.layoutType,
+          ...(w.moods || []), ...(w.facilities || []), ...(w.gimmicks || [])]
           .join(" ")
           .toLowerCase();
         if (!haystack.includes(q)) return false;
       }
 
-      if (state.tags.size > 0) {
-        const hasTag = (w.tags || []).some((t) => state.tags.has(t));
-        if (!hasTag) return false;
+      // 間取り・雰囲気: 選んだどれかに当てはまる / 設備: 選んだものがすべてある
+      if (state.layouts.size > 0 && !state.layouts.has(w.layoutCategory)) return false;
+      if (state.moods.size > 0 && !(w.moods || []).some((m) => state.moods.has(m))) return false;
+      if (state.facilities.size > 0) {
+        const have = new Set(w.facilities || []);
+        if (![...state.facilities].every((f) => have.has(f))) return false;
       }
 
       if (state.platforms.size > 0) {
@@ -180,9 +202,12 @@
     const capacityText = [w.capacity, w.recommendedCapacity ? `(推奨${w.recommendedCapacity})` : ""]
       .filter(Boolean).join(" ");
     const platformText = (w.platform || []).join(" / ");
-    const tagsHtml = (w.tags || [])
-      .map((t) => `<span class="tag">${escapeHtml(t)}</span>`)
-      .join("");
+    const chipRow = (label, items, cls) => (items && items.length)
+      ? `<div class="card__tags"><span class="card__tags-label">${escapeHtml(label)}</span>${
+          items.map((t) => `<span class="tag ${cls}">${escapeHtml(t)}</span>`).join("")}</div>`
+      : "";
+    const facilitiesHtml = chipRow("設備", w.facilities, "");
+    const gimmicksHtml = chipRow("ギミック", w.gimmicks, "tag--gimmick");
 
     // サムネイルはCSSのurl()ではなく<img>で表示する。
     // CSSのurl('...')の中ではHTMLエスケープ(&#39;)が効かず、引用符で抜け出せてしまうため。
@@ -212,12 +237,13 @@
           <div class="spec-table">
             ${specRow("想定人数", capacityText)}
             ${specRow("間取り", w.layoutType)}
-            ${specRow("雰囲気", w.mood)}
+            ${specRow("雰囲気", (w.moods || []).join("・"))}
             ${specRow("対応機種", platformText)}
             ${specRow("最終更新", w.updatedDate)}
           </div>
 
-          ${tagsHtml ? `<div class="card__tags">${tagsHtml}</div>` : ""}
+          ${facilitiesHtml}
+          ${gimmicksHtml}
 
           <div class="card__footer">
             ${worldBtn}
@@ -259,7 +285,9 @@
   });
 
   els.resetBtn.addEventListener("click", () => {
-    state.tags.clear();
+    state.layouts.clear();
+    state.moods.clear();
+    state.facilities.clear();
     state.platforms.clear();
     state.query = "";
     state.capacityMax = null;
