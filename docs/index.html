@@ -82,6 +82,22 @@
       <p>キーワードや絞り込み条件を変えて、もう一度お試しください。</p>
     </div>
   </main>
+
+  <dialog class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="gallery__head">
+      <h2 class="gallery__title" id="gallery-title"></h2>
+      <button type="button" class="gallery__close" id="gallery-close" aria-label="閉じる">×</button>
+    </div>
+    <figure class="gallery__figure">
+      <img id="gallery-img" alt="">
+      <figcaption class="gallery__caption" id="gallery-caption"></figcaption>
+    </figure>
+    <div class="gallery__nav">
+      <button type="button" class="btn" id="gallery-prev">← 前へ</button>
+      <span class="gallery__count" id="gallery-count"></span>
+      <button type="button" class="btn" id="gallery-next">次へ →</button>
+    </div>
+  </dialog>
 </div>
 
 <footer class="site-footer">

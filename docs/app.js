@@ -15,7 +15,9 @@
     query: "",
     capacityMax: null,
     sort: "favorites-desc",
+    shots: {},        // ワールドID → 写真（shots.json。現地調査で撮って公開を選んだもの）
   };
+  const gallery = { list: [], index: 0, title: "" };
 
   const els = {
     grid: document.getElementById("listing-grid"),
@@ -34,7 +36,40 @@
     sortSelect: document.getElementById("sort-select"),
     resetBtn: document.getElementById("reset-filters"),
     generatedAt: document.getElementById("generated-at"),
+    gallery: document.getElementById("gallery"),
+    galleryTitle: document.getElementById("gallery-title"),
+    galleryImg: document.getElementById("gallery-img"),
+    galleryCaption: document.getElementById("gallery-caption"),
+    galleryCount: document.getElementById("gallery-count"),
+    galleryPrev: document.getElementById("gallery-prev"),
+    galleryNext: document.getElementById("gallery-next"),
+    galleryClose: document.getElementById("gallery-close"),
   };
+
+  const WID_RE = /wrld_[0-9a-f-]{36}/;
+  // shots.json の画像パスは、この形のものだけを使う（他のURLを読み込まない）
+  const SHOT_SRC_RE = /^shots\/wrld_[0-9a-f-]{36}\/[0-9a-f]{12}\.webp$/;
+
+  function worldIdOf(w) {
+    const m = String(w.worldUrl || "").match(WID_RE);
+    return m ? m[0] : "";
+  }
+
+  async function loadShots() {
+    try {
+      const res = await fetch("shots.json", { cache: "no-store" });
+      if (!res.ok) return;
+      const payload = await res.json();
+      const worlds = payload.worlds || {};
+      Object.keys(worlds).forEach((wid) => {
+        if (!WID_RE.test(wid)) return;
+        const list = (worlds[wid] || []).filter((s) => SHOT_SRC_RE.test(String(s.src || "")));
+        if (list.length) state.shots[wid] = list;
+      });
+    } catch (_) {
+      // 写真が無くてもサイトは表示する
+    }
+  }
 
   /** "最大32人" や "32" など揺れのある表記から先頭の数値だけを取り出す */
   function extractNumber(value) {
@@ -81,6 +116,7 @@
       state.all = [];
     }
 
+    await loadShots();
     buildFilterOptions();
     render();
   }
@@ -211,7 +247,8 @@
 
     // サムネイルはCSSのurl()ではなく<img>で表示する。
     // CSSのurl('...')の中ではHTMLエスケープ(&#39;)が効かず、引用符で抜け出せてしまうため。
-    const thumbUrl = safeUrl(w.thumbnailUrl);
+    const shots = state.shots[worldIdOf(w)] || [];
+    const thumbUrl = safeUrl(w.thumbnailUrl) || (shots[0] ? shots[0].src : "");
     const thumb = thumbUrl
       ? `<div class="card__thumb"><img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(w.name || "ワールド")}のサムネイル" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
       : `<div class="card__thumb card__thumb--empty">画像なし</div>`;
@@ -222,6 +259,10 @@
       : "";
 
     const worldUrl = safeUrl(w.worldUrl);
+    const photoBtn = shots.length
+      ? `<button type="button" class="btn" data-gallery="${escapeHtml(worldIdOf(w))}">写真を見る（${shots.length}枚）</button>`
+      : "";
+
     const worldBtn = worldUrl
       ? `<a class="btn btn--primary" href="${escapeHtml(worldUrl)}" target="_blank" rel="noopener noreferrer">VRChatで見る</a>`
       : "";
@@ -247,6 +288,7 @@
 
           <div class="card__footer">
             ${worldBtn}
+            ${photoBtn}
             ${reviewBtn}
           </div>
         </div>
@@ -267,6 +309,41 @@
       els.grid.innerHTML = filtered.map(renderCard).join("");
     }
   }
+
+  /* ---------- 写真ギャラリー ---------- */
+  function showGallery(i) {
+    const n = gallery.list.length;
+    gallery.index = (i + n) % n;
+    const s = gallery.list[gallery.index];
+    els.galleryImg.src = s.src;
+    els.galleryImg.width = s.w || 1280;
+    els.galleryImg.height = s.h || 720;
+    els.galleryImg.alt = s.caption ? `${gallery.title}：${s.caption}` : `${gallery.title}の写真 ${gallery.index + 1}`;
+    els.galleryCaption.textContent = s.caption || "";
+    els.galleryCount.textContent = `${gallery.index + 1} / ${n}`;
+    els.galleryPrev.disabled = els.galleryNext.disabled = n < 2;
+  }
+
+  els.grid.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-gallery]");
+    if (!btn) return;
+    const wid = btn.getAttribute("data-gallery");
+    const w = state.all.find((x) => worldIdOf(x) === wid);
+    gallery.list = state.shots[wid] || [];
+    if (!gallery.list.length) return;
+    gallery.title = (w && w.name) || "ワールド";
+    els.galleryTitle.textContent = gallery.title;
+    showGallery(0);
+    els.gallery.showModal();
+  });
+  els.galleryPrev.addEventListener("click", () => showGallery(gallery.index - 1));
+  els.galleryNext.addEventListener("click", () => showGallery(gallery.index + 1));
+  els.galleryClose.addEventListener("click", () => els.gallery.close());
+  els.gallery.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") showGallery(gallery.index - 1);
+    if (e.key === "ArrowRight") showGallery(gallery.index + 1);
+  });
+  els.gallery.addEventListener("click", (e) => { if (e.target === els.gallery) els.gallery.close(); });
 
   els.searchInput.addEventListener("input", (e) => {
     state.query = e.target.value;

@@ -390,6 +390,7 @@ button:focus-visible {
 .card__footer {
   margin-top: auto;
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   padding-top: 4px;
 }
@@ -477,3 +478,34 @@ button:focus-visible {
   from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+
+/* ---------- 写真ギャラリー ---------- */
+.gallery {
+  width: min(1040px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: var(--surface, #FFFFFF);
+  color: var(--ink);
+  box-sizing: border-box;
+}
+.gallery::backdrop { background: rgba(10, 20, 15, 0.72); }
+.gallery__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.gallery__title { margin: 0; font-size: 18px; }
+.gallery__close {
+  width: 44px; height: 44px; border: 1px solid var(--line-strong); border-radius: 8px;
+  background: transparent; color: var(--ink); font-size: 22px; cursor: pointer;
+}
+.gallery__figure { margin: 0; }
+.gallery__figure img {
+  display: block; width: 100%; height: auto; max-height: calc(100vh - 220px);
+  object-fit: contain; border-radius: 6px;
+}
+.gallery__caption { margin-top: 8px; font-size: 14px; color: var(--ink-soft); min-height: 1.4em; }
+.gallery__nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+.gallery__count { font-size: 13px; color: var(--muted); }
+.gallery__nav .btn:disabled { opacity: 0.4; cursor: default; }
+button.btn { font-family: inherit; }
+.gallery__nav .btn { flex: 0 0 auto; min-height: 44px; }
