@@ -118,14 +118,43 @@
 
     await loadShots();
     updateStats();
+    applyUrlParams();
     buildFilterOptions();
     render();
+  }
+
+  /**
+   * コラムなどからのリンク用：?facility=ミラー&platform=Quest&mood=北欧&layout=1R&cap=4&q=語句
+   * 値は state に入れるだけで、HTMLには textContent / value 経由でしか出さない。
+   */
+  function applyUrlParams() {
+    let params;
+    try { params = new URLSearchParams(window.location.search); } catch (e) { return; }
+    const take = (key, set) => params.getAll(key).slice(0, 10).forEach((v) => {
+      const t = String(v).trim().slice(0, 40);
+      if (t) set.add(t);
+    });
+    take("layout", state.layouts);
+    take("mood", state.moods);
+    take("facility", state.facilities);
+    take("platform", state.platforms);
+    const cap = parseInt(params.get("cap") || "", 10);
+    if (Number.isFinite(cap) && cap > 0 && cap < 1000) {
+      state.capacityMax = cap;
+      els.capacityMax.value = String(cap);
+    }
+    const q = (params.get("q") || "").slice(0, 60);
+    if (q) {
+      state.query = q;
+      els.searchInput.value = q;
+    }
   }
 
   /** 選択肢を集めてチップを並べる。選択肢が無いグループは丸ごと隠す */
   function fillChips(container, group, values, selectedSet) {
     container.innerHTML = "";
-    const sorted = [...values].sort((a, b) => a.localeCompare(b, "ja"));
+    // URLで指定された条件がデータに無くても、押された状態のチップを出して外せるようにする
+    const sorted = [...new Set([...values, ...selectedSet])].sort((a, b) => a.localeCompare(b, "ja"));
     sorted.forEach((v) => container.appendChild(makeChip(v, selectedSet, () => render())));
     if (group) group.hidden = sorted.length === 0;
   }
@@ -147,7 +176,7 @@
     fillChips(els.facilityFilter, els.facilityGroup, facilitySet, state.facilities);
 
     els.platformFilter.innerHTML = "";
-    [...platformSet].sort().forEach((p) => {
+    [...new Set([...platformSet, ...state.platforms])].sort().forEach((p) => {
       els.platformFilter.appendChild(makeChip(p, state.platforms, () => render()));
     });
   }
@@ -157,7 +186,7 @@
     btn.type = "button";
     btn.className = "chip";
     btn.textContent = label;
-    btn.setAttribute("aria-pressed", "false");
+    btn.setAttribute("aria-pressed", selectedSet.has(label) ? "true" : "false");
     btn.addEventListener("click", () => {
       if (selectedSet.has(label)) {
         selectedSet.delete(label);
