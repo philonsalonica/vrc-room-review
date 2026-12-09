@@ -1,7 +1,59 @@
 {
-  "generatedAt": "2026-12-09T01:58:28+00:00",
-  "count": 2,
+  "generatedAt": "2026-12-09T11:17:59+00:00",
+  "count": 6,
   "listings": [
+    {
+      "id": "5",
+      "worldUrl": "https://vrchat.com/home/world/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653",
+      "name": "メゾン荘 201号室",
+      "authorName": "ARUSON_EF",
+      "authorId": "usr_42a4ec2c-3759-45e0-99fb-0e05135473cc",
+      "description": "Mirror ⁄ Video ⁄ QVPen ⁄ AudioLink ⁄ AvaterNow ⁄ LightVolumes",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1SLDK（寝室 約5.9畳（9.62㎡）／リビング 約12.5畳（20.4㎡）／天井高 約2.30m・実測目安）",
+      "layoutCategory": "1SLDK",
+      "moods": [
+        "和風",
+        "ミニマル"
+      ],
+      "facilities": [
+        "こたつ",
+        "動画プレイヤー",
+        "ミラー",
+        "ペン",
+        "ベランダ",
+        "トイレ",
+        "洗面所",
+        "浴室",
+        "キッチン",
+        "テレビ",
+        "布団",
+        "ImagePad",
+        "カレンダー",
+        "イベントカレンダー",
+        "AvatarNow"
+      ],
+      "gimmicks": [
+        "照明ON/OFF",
+        "飲食物を持てる",
+        "ミラー切替",
+        "シャワー・水"
+      ],
+      "visits": null,
+      "favorites": 105343,
+      "publicationDate": "2023-05-03",
+      "updatedDate": "2026-09-26",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_ec42666e-76cf-44ea-a3f5-ad89e764309d/2/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
     {
       "id": "105",
       "worldUrl": "https://vrchat.com/home/world/wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc",
@@ -42,6 +94,143 @@
       "publicationDate": "2022-06-26",
       "updatedDate": "2026-10-02",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_a2a55516-471c-4885-9b28-461aa4d439b9/5/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "384",
+      "worldUrl": "https://vrchat.com/home/world/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64",
+      "name": "美味しいごはんをみんなで食べたい！",
+      "authorName": "Fukazawa",
+      "authorId": "usr_06d3df67-c1cd-4d1b-8608-72d3baee874c",
+      "description": "せめてご飯を食べている時くらいは救われている状態であってほしいものです。",
+      "capacity": "40",
+      "recommendedCapacity": "20",
+      "platform": [
+        "PC"
+      ],
+      "layoutType": "2LDK（ダイニングキッチン 約16.6畳（26.95㎡）／寝室 約20.0畳（32.45㎡）／リビング 約32.5畳（52.8㎡）／プレイルーム 約12.9畳（20.9㎡）／天井高 約2.85m・実測目安）",
+      "layoutCategory": "2LDK",
+      "moods": [
+        "モダン",
+        "和風",
+        "夜景",
+        "マンション"
+      ],
+      "facilities": [
+        "ソファ",
+        "ベッド",
+        "キッチン",
+        "ダイニング",
+        "テレビ",
+        "動画プレイヤー",
+        "ミラー",
+        "ペン",
+        "麻雀卓"
+      ],
+      "gimmicks": [
+        "照明ON/OFF",
+        "ミラー切替",
+        "飲食物を持てる",
+        "季節演出",
+        "音声遮断"
+      ],
+      "visits": null,
+      "favorites": 7149,
+      "publicationDate": "2024-12-02",
+      "updatedDate": "2026-10-04",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_7b9fb4c3-7ea8-4384-877e-287f6ff774e7/23/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "740",
+      "worldUrl": "https://vrchat.com/home/world/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600",
+      "name": "古民家ドッグラン",
+      "authorName": "お茶-Ocha",
+      "authorId": "usr_c188d4bd-8760-486d-9d6b-1cfd259af299",
+      "description": "犬と過ごす、何でもない幸せ。 Find joy in the little moments with dogs․ 古民家で犬を撫でたり、ボールで遊んだり、おやつをあげたり。一緒に添い寝もできる、のんびりしたふれあいワールドです。 Pet the dogs‚ play fetch‚ give them treats‚ or curl up beside them for a nap in a cozy traditional Japanese home․ ひとりでも、フレンドとでも。好きなだけ、ゆっくりしていってね。 Come on your own or with friends․ Stay and relax as long as you like․",
+      "capacity": "32",
+      "recommendedCapacity": "16",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "2LD+庭（リビングダイニング 約12.2畳（19.8㎡）／和室 約5.8畳（9.41㎡）／天井高 約2.20m・実測目安）",
+      "layoutCategory": "2LD+庭",
+      "moods": [
+        "和風",
+        "レトロ",
+        "ナチュラル"
+      ],
+      "facilities": [
+        "庭",
+        "ダイニング",
+        "ミラー",
+        "ペン",
+        "動画プレイヤー",
+        "テレビ",
+        "本棚",
+        "デスク",
+        "縁側"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "季節演出",
+        "ドア開閉"
+      ],
+      "visits": null,
+      "favorites": 17216,
+      "publicationDate": "2026-09-18",
+      "updatedDate": "2026-09-22",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_345cd686-1f94-4ecd-982f-d7bcd542da3a/3/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "1726",
+      "worldUrl": "https://vrchat.com/home/world/wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58",
+      "name": "雨音のすみか - Amaoto no sumika",
+      "authorName": "猫宮くるみ",
+      "authorId": "usr_87d75af7-7c83-4a95-9d5f-98c8735d9923",
+      "description": "雨音を聞きながらゆったり過ごせる睡眠ワールドです。VRでは左トリガーを素早く2回押すとメニューを表示できます。｜耳かき｜調整可能な天井スクリーン｜どこでもアニメーション｜imagePad｜FlipCamera｜【11⁄4 雨音・入退出音に音量スライダーと自動セーブ機能を追加 ⁄ サブスクリーンにフレームを追加 ⁄ サブスクリーンON時にメインを自動非表示 ⁄ ナイトモードを統合 ⁄ 2つのメニューの開閉タイミングを統一】",
+      "capacity": "32",
+      "recommendedCapacity": "16",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1R（寝室 約10.8畳（17.55㎡）／天井高 約2.80m・実測目安）",
+      "layoutCategory": "1R",
+      "moods": [
+        "モダン",
+        "ミニマル",
+        "夜景",
+        "雨",
+        "ホテル"
+      ],
+      "facilities": [
+        "ベッド",
+        "テレビ",
+        "動画プレイヤー",
+        "ミラー",
+        "ペン"
+      ],
+      "gimmicks": [
+        "照明ON/OFF",
+        "天候切替",
+        "ミラー切替"
+      ],
+      "visits": null,
+      "favorites": 8322,
+      "publicationDate": "2025-05-26",
+      "updatedDate": "2026-11-05",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_a2c39ed7-069b-43f0-bbda-4a638e25a5fc/15/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
       "status": "調査済"
