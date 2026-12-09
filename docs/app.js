@@ -108,7 +108,7 @@
       if (payload.generatedAt) {
         const d = new Date(payload.generatedAt);
         if (!isNaN(d)) {
-          els.generatedAt.textContent = `情報更新日時: ${d.toLocaleString("ja-JP")}`;
+          els.generatedAt.textContent = `物件情報 最終更新：${d.toLocaleString("ja-JP", { dateStyle: "long", timeStyle: "short" })}`;
         }
       }
     } catch (err) {
@@ -117,6 +117,7 @@
     }
 
     await loadShots();
+    updateStats();
     buildFilterOptions();
     render();
   }
@@ -213,6 +214,9 @@
       case "updated-desc":
         sorted.sort((a, b) => (b.updatedDate || "").localeCompare(a.updatedDate || ""));
         break;
+      case "built-desc":
+        sorted.sort((a, b) => (b.publicationDate || "").localeCompare(a.publicationDate || ""));
+        break;
       case "capacity-asc": {
         const capOf = (w) => extractNumber(w.recommendedCapacity) ?? extractNumber(w.capacity) ?? 9999;
         sorted.sort((a, b) => capOf(a) - capOf(b));
@@ -225,18 +229,62 @@
     return sorted;
   }
 
-  function specRow(label, value) {
+  function specRow(label, value, note) {
     if (!value) return "";
     return `
       <div class="spec-row">
         <div class="spec-row__label">${escapeHtml(label)}</div>
-        <div class="spec-row__value">${escapeHtml(value)}</div>
+        <div class="spec-row__value">${escapeHtml(value)}${note ? `<span class="spec-row__note">${escapeHtml(note)}</span>` : ""}</div>
       </div>`;
   }
 
+  /** "2022-06-26" → Date（無効なら null） */
+  function parseDate(s) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || ""));
+    return m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : null;
+  }
+
+  function monthsSince(d) {
+    const now = new Date();
+    let months = (now.getFullYear() - d.getFullYear()) * 12 + (now.getMonth() - d.getMonth());
+    if (now.getDate() < d.getDate()) months -= 1;
+    return Math.max(0, months);
+  }
+
+  /** 公開日から「築◯年◯か月」 */
+  function builtAge(w) {
+    const d = parseDate(w.publicationDate);
+    if (!d) return "";
+    const m = monthsSince(d);
+    const y = Math.floor(m / 12), r = m % 12;
+    if (y === 0) return r === 0 ? "新築" : `築${r}か月`;
+    return r === 0 ? `築${y}年` : `築${y}年${r}か月`;
+  }
+
+  function formatYmd(s) {
+    const d = parseDate(s);
+    return d ? `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日` : "";
+  }
+
+  /** 物件の特徴バッジ（データから機械的に付ける。評価はしない） */
+  function badges(w, shots) {
+    const out = [];
+    const pub = parseDate(w.publicationDate);
+    const upd = parseDate(w.updatedDate);
+    if (pub && monthsSince(pub) < 12) out.push(["築浅", "badge--new"]);
+    if (upd && monthsSince(upd) < 2) out.push(["リフォーム直後", "badge--new"]);
+    if (shots.length) out.push(["内見写真あり", ""]);
+    const rc = extractNumber(w.recommendedCapacity);
+    if (rc !== null && rc <= 4) out.push(["少人数向け", ""]);
+    out.push(["即入居可", ""]);
+    return out.map(([t, c]) => `<span class="badge ${c}">${escapeHtml(t)}</span>`).join("");
+  }
+
   function renderCard(w) {
-    const capacityText = [w.capacity, w.recommendedCapacity ? `(推奨${w.recommendedCapacity})` : ""]
-      .filter(Boolean).join(" ");
+    const capacity = extractNumber(w.capacity);
+    const recommended = extractNumber(w.recommendedCapacity);
+    const capacityText = capacity !== null ? `${capacity}名` : (w.capacity || "");
+    const capacityNote = recommended !== null ? `（ゆったり過ごせるのは${recommended}名まで）` : "";
     const platformText = (w.platform || []).join(" / ");
     const chipRow = (label, items, cls) => (items && items.length)
       ? `<div class="card__tags"><span class="card__tags-label">${escapeHtml(label)}</span>${
@@ -248,14 +296,14 @@
     // サムネイルはCSSのurl()ではなく<img>で表示する。
     // CSSのurl('...')の中ではHTMLエスケープ(&#39;)が効かず、引用符で抜け出せてしまうため。
     const shots = state.shots[worldIdOf(w)] || [];
-    const thumbUrl = safeUrl(w.thumbnailUrl) || (shots[0] ? shots[0].src : "");
+    const thumbUrl = (shots[0] ? shots[0].src : "") || safeUrl(w.thumbnailUrl);
     const thumb = thumbUrl
-      ? `<div class="card__thumb"><img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(w.name || "ワールド")}のサムネイル" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
-      : `<div class="card__thumb card__thumb--empty">画像なし</div>`;
+      ? `<div class="card__thumb"><img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(w.name || "物件")}の外観・室内" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`
+      : `<div class="card__thumb card__thumb--empty">写真準備中</div>`;
 
     const reviewUrl = safeUrl(w.reviewVideoUrl);
     const reviewBtn = reviewUrl
-      ? `<a class="btn" href="${escapeHtml(reviewUrl)}" target="_blank" rel="noopener noreferrer">レビュー動画を見る</a>`
+      ? `<a class="btn" href="${escapeHtml(reviewUrl)}" target="_blank" rel="noopener noreferrer">ルームツアー動画</a>`
       : "";
 
     const worldUrl = safeUrl(w.worldUrl);
@@ -264,23 +312,35 @@
       : "";
 
     const worldBtn = worldUrl
-      ? `<a class="btn btn--primary" href="${escapeHtml(worldUrl)}" target="_blank" rel="noopener noreferrer">VRChatで見る</a>`
+      ? `<a class="btn btn--primary" href="${escapeHtml(worldUrl)}" target="_blank" rel="noopener noreferrer">VRChatで内見する</a>`
       : "";
+
+    const built = builtAge(w);
+    const builtNote = w.publicationDate ? `（${formatYmd(w.publicationDate)} 公開）` : "";
 
     return `
       <article class="card">
         ${thumb}
         <div class="card__body">
-          <h3 class="card__title">${escapeHtml(w.name || "無題のワールド")}</h3>
-          <p class="card__author">${escapeHtml(w.authorName || "作者不明")}</p>
+          <div class="card__badges">${badges(w, shots)}</div>
+          <h3 class="card__title">${escapeHtml(w.name || "名称未設定の物件")}</h3>
+          <p class="card__author">設計・施工：${escapeHtml(w.authorName || "不明")}</p>
+
+          <div class="price">
+            <div class="price__main"><span class="price__label">賃料</span><span class="price__value">0</span><span class="price__unit">円</span></div>
+            <p class="price__sub">管理費 0円／敷金 なし／礼金 なし</p>
+          </div>
+
           ${w.description ? `<p class="card__desc">${escapeHtml(w.description)}</p>` : ""}
 
           <div class="spec-table">
-            ${specRow("想定人数", capacityText)}
             ${specRow("間取り", w.layoutType)}
+            ${specRow("定員", capacityText, capacityNote)}
+            ${specRow("築年数", built, builtNote)}
+            ${specRow("最終リフォーム", formatYmd(w.updatedDate))}
+            ${specRow("交通", "ポータルから徒歩0分")}
             ${specRow("雰囲気", (w.moods || []).join("・"))}
             ${specRow("対応機種", platformText)}
-            ${specRow("最終更新", w.updatedDate)}
           </div>
 
           ${facilitiesHtml}
@@ -293,6 +353,16 @@
           </div>
         </div>
       </article>`;
+  }
+
+  /** ページ上部の数字（掲載物件数・写真枚数）。データから数えるだけで、作った数字は出さない */
+  function updateStats() {
+    const count = state.all.length;
+    const photos = state.all.reduce((n, w) => n + (state.shots[worldIdOf(w)] || []).length, 0);
+    const c = document.getElementById("stat-count");
+    const p = document.getElementById("stat-photos");
+    if (c) c.textContent = String(count);
+    if (p) p.textContent = String(photos);
   }
 
   function render() {

@@ -3,29 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VRC ルーム探訪 | VRChatのお部屋系ワールド検索</title>
-<meta name="description" content="VRChatの「お部屋」「くつろぎ」系ワールドを、実際の内見のように紹介・検索できるサイトです。">
+<title>VRCルーム探訪 | 家賃0円のVRChatお部屋ワールド物件検索</title>
+<meta name="description" content="家賃0円・敷金礼金なし・ポータルから徒歩0分。VRChatの「お部屋」系ワールドを、不動産サイト風にご紹介する物件検索サイトです。">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<div class="topbar">
+  <div class="topbar__inner">
+    <span>VR不動産ポータル</span>
+    <span class="topbar__sep" aria-hidden="true">｜</span>
+    <span>掲載物件はすべて<b>家賃0円</b>・<b>仲介手数料0円</b></span>
+  </div>
+</div>
+
 <header class="site-header">
   <div class="site-header__inner">
-    <h1 class="site-title">
-      VRCルーム探訪
-      <small>VRChatの「お部屋」系ワールド内見サイト</small>
-    </h1>
-    <div class="site-subline" id="generated-at"></div>
+    <a class="site-brand" href="index.html">
+      <img class="site-brand__mark" src="img/logo-mark.webp" alt="" width="200" height="141">
+      <span class="site-brand__text">
+        <span class="site-title">VRCルーム探訪</span>
+        <span class="site-tagline">VRChatの「お部屋」系ワールド 物件検索サイト</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="サイト内メニュー">
+      <a href="#search">物件をさがす</a>
+      <a href="#flow">内見の流れ</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#about">当サイトについて</a>
+      <a href="company.html">会社案内</a>
+    </nav>
   </div>
 </header>
 
-<div class="layout">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="hero__kicker">本日も全物件、家賃据え置き</p>
+      <h1 class="hero__title" id="hero-title">家賃0円、敷金・礼金なし。<br>ポータルから徒歩0分。</h1>
+      <p class="hero__lead">
+        VRChatの「住めそうな」ワールドを、運営者が実際に内見して、間取り・設備・広さを物件情報風にまとめています。
+        気になる物件は、その場でVRChatから内見できます。
+      </p>
+      <a class="hero__cta" href="#search">物件をさがす</a>
+    </div>
+    <dl class="hero__stats">
+      <div class="stat"><dt>掲載物件</dt><dd><span id="stat-count">–</span><small>件</small></dd></div>
+      <div class="stat"><dt>内見写真</dt><dd><span id="stat-photos">–</span><small>枚</small></dd></div>
+      <div class="stat stat--price"><dt>平均賃料</dt><dd><span>0</span><small>円</small></dd></div>
+    </dl>
+  </div>
+  <p class="hero__updated" id="generated-at"></p>
+</section>
+
+<div class="layout" id="search">
   <aside class="filters" aria-label="絞り込み検索">
-    <h2>絞り込み</h2>
+    <h2>条件を絞り込む</h2>
 
     <div class="filter-group">
-      <label class="filter-group__label" for="search-input">キーワード</label>
-      <input id="search-input" class="search-input" type="text" placeholder="ワールド名・作者名・設備などから検索">
+      <label class="filter-group__label" for="search-input">フリーワード</label>
+      <input id="search-input" class="search-input" type="text" placeholder="物件名・設計者・設備など">
     </div>
 
     <div class="filter-group" id="layout-group">
@@ -44,42 +81,42 @@
     </div>
 
     <div class="filter-group">
-      <span class="filter-group__label">対応プラットフォーム</span>
+      <span class="filter-group__label">対応機種</span>
       <div class="chip-list" id="platform-filter"></div>
     </div>
 
     <div class="filter-group">
-      <span class="filter-group__label">想定人数（上限）</span>
+      <label class="filter-group__label" for="capacity-max">定員（上限）</label>
       <div class="range-row">
         <input type="number" id="capacity-max" min="1" placeholder="例: 8">
-        <span>人まで</span>
+        <span>名まで</span>
       </div>
     </div>
 
-    <button class="filters-reset" id="reset-filters" type="button">絞り込みをリセット</button>
+    <button class="filters-reset" id="reset-filters" type="button">条件をリセット</button>
   </aside>
 
   <main>
     <div class="data-notice" id="data-notice" hidden>
-      現在、著作権チェック等が完了し公開できるワールドがまだ登録されていません。
-      調査・レビューが完了次第、随時掲載されます。
+      ただいま内見済みの物件がありません。運営者が現地（VRChat）で内見し、著作権などの確認が済み次第、順次掲載します。
     </div>
 
     <div class="results-bar">
-      <div class="results-count"><strong id="result-count">0</strong> 件のワールドが見つかりました</div>
-      <select class="sort-select" id="sort-select">
-        <option value="favorites-desc">お気に入りが多い順</option>
-        <option value="updated-desc">更新が新しい順</option>
-        <option value="capacity-asc">想定人数が少ない順</option>
-        <option value="name-asc">名前順</option>
+      <h2 class="results-count"><strong id="result-count">0</strong> 件の物件が見つかりました</h2>
+      <select class="sort-select" id="sort-select" aria-label="並び替え">
+        <option value="favorites-desc">人気順（お気に入り数）</option>
+        <option value="updated-desc">リフォームが新しい順</option>
+        <option value="built-desc">築浅順</option>
+        <option value="capacity-asc">定員が少ない順</option>
+        <option value="name-asc">物件名順</option>
       </select>
     </div>
 
     <div class="listing-grid" id="listing-grid" data-animate="true"></div>
 
     <div class="empty-state" id="empty-state" hidden>
-      <h3>条件に合うワールドが見つかりませんでした</h3>
-      <p>キーワードや絞り込み条件を変えて、もう一度お試しください。</p>
+      <h3>条件に合う物件が見つかりませんでした</h3>
+      <p>条件を少しゆるめて、もう一度おさがしください。家賃はどの物件も0円です。</p>
     </div>
   </main>
 
@@ -100,9 +137,101 @@
   </dialog>
 </div>
 
+<section class="info-section" id="flow" aria-labelledby="flow-title">
+  <div class="info-section__inner">
+    <h2 class="section-title" id="flow-title">ご内見からご入居までの流れ</h2>
+    <ol class="flow">
+      <li class="flow__step">
+        <span class="flow__num">1</span>
+        <h3>物件をさがす</h3>
+        <p>間取り・雰囲気・設備で絞り込めます。家賃での絞り込みはありません。全部0円です。</p>
+      </li>
+      <li class="flow__step">
+        <span class="flow__num">2</span>
+        <h3>内見する</h3>
+        <p>「VRChatで内見する」から、その場でワールドへ。ご予約・担当者の同行は不要です（担当者もいません）。</p>
+      </li>
+      <li class="flow__step">
+        <span class="flow__num">3</span>
+        <h3>ご入居</h3>
+        <p>気に入ったら、VRChatでお気に入り登録を。審査・保証人・印鑑は不要です。何部屋でも同時にご入居いただけます。</p>
+      </li>
+      <li class="flow__step">
+        <span class="flow__num">4</span>
+        <h3>ご退去</h3>
+        <p>ワールドから出るだけ。解約予告・原状回復・退去費用は一切かかりません。またいつでも戻ってきてください。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="info-section info-section--alt" id="faq" aria-labelledby="faq-title">
+  <div class="info-section__inner info-section__inner--narrow">
+    <h2 class="section-title" id="faq-title">よくある質問</h2>
+    <div class="faq">
+      <details>
+        <summary>本当に家賃0円ですか？</summary>
+        <p>はい。VRChatのアカウントがあれば、どの物件にも無料で入れます。ただし、パソコンやVR機器の電気代は入居者様のご負担となります。また、一部のワールドにはVIPルームのサブスクやアイテム購入のシステムがございます。事前にご確認の上、ご利用ください。</p>
+      </details>
+      <details>
+        <summary>広さや間取りはどうやって調べていますか？</summary>
+        <p>運営者がアバターに付けたメジャーで、現地で実測しています。畳数は1畳＝1.62㎡で換算した目安です。部屋の内側で測っているため、実際の不動産広告（壁の中心で測る）より少し小さめに出ます。</p>
+      </details>
+      <details>
+        <summary>ペットは飼えますか？</summary>
+        <p>物件によっては、最初から動物が住んでいることがあります。仲良くしてあげてください。</p>
+      </details>
+      <details>
+        <summary>住民票は移せますか？</summary>
+        <p>移せません。郵便物も届きません。現実のお住まいは大切になさってください。</p>
+      </details>
+      <details>
+        <summary>どんな物件を掲載していますか？</summary>
+        <p>少人数でくつろげる、現実の住まいに近いワールドが中心です。運営者が実際に内見した物件だけを掲載しています。</p>
+      </details>
+      <details>
+        <summary>ワールド制作者の方へ</summary>
+        <p>掲載の取り下げや、情報の修正をご希望の場合はお知らせください。速やかに対応します。ご連絡は運営者のXアカウント <a href="https://x.com/PhilonSalonica" target="_blank" rel="noopener noreferrer">@PhilonSalonica</a> までDMまたはリプライでお願いします。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="info-section" id="about" aria-labelledby="about-title">
+  <div class="info-section__inner info-section__inner--narrow">
+    <h2 class="section-title" id="about-title">当サイトについて</h2>
+    <p>
+      「VRCルーム探訪」は、VRChatのルームワールドを、物件情報のような形でご紹介するファンサイトです。
+      ワールドの基本情報はVRChatから自動で更新し、間取り・設備・写真は運営者が現地で内見して記録しています。
+    </p>
+    <p>
+      掲載している写真は、運営者が内見時に撮影したものです。各ワールドの著作権は、それぞれの制作者に帰属します。
+    </p>
+  </div>
+</section>
+
 <footer class="site-footer">
-  掲載情報はVRChat公式APIおよび現地調査に基づきます。著作権上の配慮からレビュー・確認が完了したワールドのみ掲載しています。<br>
-  各ワールドの詳細・訪問はVRChat内から行ってください。
+  <div class="site-footer__inner">
+    <div class="company">
+      <img class="company__logo" src="img/logo-white.webp" alt="ブイチャ不動産 VRC REAL ESTATE" width="300" height="217">
+      <h2 class="company__title">会社概要</h2>
+      <dl class="company__table">
+        <div><dt>商号</dt><dd>ブイチャ不動産</dd></div>
+        <div><dt>所在地</dt><dd>インターネットのどこか</dd></div>
+        <div><dt>定休日</dt><dd>なし</dd></div>
+        <div><dt>取扱物件</dt><dd>VRChatのルームワールド</dd></div>
+        <div><dt>仲介手数料</dt><dd>0円</dd></div>
+        <div><dt>お問い合わせ</dt><dd><a href="https://x.com/PhilonSalonica" target="_blank" rel="noopener noreferrer">X @PhilonSalonica</a></dd></div>
+        <div><dt>宅建業免許</dt><dd>なし</dd></div>
+      </dl>
+      <p class="company__more"><a href="company.html">会社案内・コーポレートメッセージ →</a></p>
+    </div>
+    <div class="site-footer__notes">
+      <p>当サイトは不動産情報サイトのパロディです。実在の不動産物件・不動産事業者とは一切関係ありません。掲載物件はすべてVRChat内のワールドで、実際に住むことはできません。</p>
+      <p>掲載情報はVRChatのデータと運営者の現地調査に基づきます。各ワールドの詳細・訪問はVRChat内から行ってください。</p>
+      <p class="site-footer__copy">© ブイチャ不動産 ／ VRCルーム探訪</p>
+    </div>
+  </div>
 </footer>
 
 <script src="app.js"></script>
