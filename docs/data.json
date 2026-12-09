@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T00:34:24+00:00",
-  "count": 3,
+  "generatedAt": "2026-12-09T01:55:18+00:00",
+  "count": 4,
   "listings": [
     {
       "id": "2",
@@ -70,6 +70,50 @@
       "publicationDate": "2021-04-14",
       "updatedDate": "2026-12-01",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_3e1aeff6-18bb-4309-923d-924f689160da/35/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "105",
+      "worldUrl": "https://vrchat.com/home/world/wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc",
+      "name": "Nordic Lakehouse Home 2․0",
+      "authorName": "Arkîe",
+      "authorId": "usr_eb787e41-5a11-47b3-b720-6cc9c5fb566c",
+      "description": "Relax in a chill nordic lake house with a cozy‚ quiet environment while gazing up to the sky․ Final update˸ Rebuilt the second floor completely‚ 150 mb less build size‚ performance optimizations․",
+      "capacity": "40",
+      "recommendedCapacity": "20",
+      "platform": [
+        "PC"
+      ],
+      "layoutType": "2SLD+1L（リビング 約46.9畳（76.12㎡）／寝室 約6.9畳（11.2㎡）／天井高 約3.35m・実測目安）",
+      "layoutCategory": "2SLD+1L",
+      "moods": [
+        "北欧",
+        "ナチュラル",
+        "森",
+        "湖畔"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "ダイニング",
+        "浴室",
+        "トイレ",
+        "動画プレイヤー",
+        "ミラー",
+        "ペン",
+        "暖炉"
+      ],
+      "gimmicks": [
+        "照明ON/OFF",
+        "ミラー切替"
+      ],
+      "visits": null,
+      "favorites": 46715,
+      "publicationDate": "2022-06-26",
+      "updatedDate": "2026-10-02",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_a2a55516-471c-4885-9b28-461aa4d439b9/5/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
       "status": "調査済"
