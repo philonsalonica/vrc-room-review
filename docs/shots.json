@@ -1,5 +1,31 @@
 {
  "worlds": {
+  "wrld_306830dc-afb6-457e-9b0d-b85445ec6f64": [
+   {
+    "src": "shots/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64/7e0f9f6e5e8f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ダイニングキッチン"
+   },
+   {
+    "src": "shots/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64/4527e48273ca.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64/75d7f6159caf.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64/e56666de326c.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "プレイルーム"
+   }
+  ],
   "wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75": [
    {
     "src": "shots/wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75/6e2af1b1e53a.webp",
@@ -12,6 +38,94 @@
     "w": 1280,
     "h": 720,
     "caption": "寝室"
+   }
+  ],
+  "wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653": [
+   {
+    "src": "shots/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653/73c298b6def0.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653/3b347e6af8c9.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653/96ee5942e697.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "お風呂"
+   },
+   {
+    "src": "shots/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653/68e68e964b7b.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "トイレ"
+   },
+   {
+    "src": "shots/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653/85fd1d2bec29.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "玄関"
+   },
+   {
+    "src": "shots/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653/85ff285f874e.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "キッチン"
+   },
+   {
+    "src": "shots/wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653/440b2640c7dd.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "スイッチ類"
+   }
+  ],
+  "wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600": [
+   {
+    "src": "shots/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600/f12107acdb52.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ワールド説明"
+   },
+   {
+    "src": "shots/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600/329a5101e7bf.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "庭"
+   },
+   {
+    "src": "shots/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600/5a3548ebb4f3.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビングダイニング"
+   },
+   {
+    "src": "shots/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600/15ac065235f9.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "書斎"
+   },
+   {
+    "src": "shots/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600/abfbccc41b7e.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600/71b6fda0a057.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "廊下"
+   },
+   {
+    "src": "shots/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600/acf242619f3f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "システム説明"
    }
   ],
   "wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc": [
@@ -38,6 +152,26 @@
     "w": 1280,
     "h": 720,
     "caption": "外観"
+   }
+  ],
+  "wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58": [
+   {
+    "src": "shots/wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58/2621682602ad.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58/d8ef8f48896e.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58/f75ff9a4a228.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
    }
   ]
  }
