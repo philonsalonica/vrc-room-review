@@ -13,6 +13,32 @@
     "h": 720,
     "caption": "寝室"
    }
+  ],
+  "wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc": [
+   {
+    "src": "shots/wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc/435438a1f7b3.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "一階ダイニング"
+   },
+   {
+    "src": "shots/wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc/1ce914fa0ed6.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc/58f79c8ae0e4.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "二階リビング"
+   },
+   {
+    "src": "shots/wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc/1ddcd0211dfc.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "外観"
+   }
   ]
  }
 }
