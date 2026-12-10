@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T01:20:57+00:00",
-  "count": 6,
+  "generatedAt": "2026-12-10T08:14:30+00:00",
+  "count": 9,
   "listings": [
     {
       "id": "5",
@@ -55,6 +55,63 @@
       "status": "調査済"
     },
     {
+      "id": "102",
+      "worldUrl": "https://vrchat.com/home/world/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7",
+      "name": "SuRroom",
+      "authorName": "citrusxr",
+      "authorId": "usr_0d262187-c8f4-43f1-b78f-d1618fc9a1c3",
+      "description": "Experience true VR home world․ Multilingual supported․ created by ˸ CITRUS Studio members˸［＂Shatoo＂‚ ＂ureishi＂‚ ＂Rastvas＂‚ ＂Izzy_da＂］",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "メゾネット2LDK（リビングダイニング 約31.2畳（50.57㎡）／キッチン 約3.8畳（6.2㎡）／寝室 約23.3畳（37.85㎡）／客間 約8.4畳（13.72㎡）／天井高 約2.75m・実測目安）",
+      "layoutCategory": "メゾネット2LDK",
+      "moods": [
+        "夜景"
+      ],
+      "facilities": [
+        "浴室",
+        "洗面所",
+        "トイレ",
+        "ベッド",
+        "ソファ",
+        "キッチン",
+        "ベランダ",
+        "本棚",
+        "テレビ",
+        "動画プレイヤー",
+        "ペン",
+        "ミラー",
+        "ボードゲーム",
+        "チャットパネル",
+        "アートビューア",
+        "PolygonLoading",
+        "家具コライダー",
+        "コミュニケーションタグ"
+      ],
+      "gimmicks": [
+        "音声チャンネル設定",
+        "来客チャイム",
+        "AudioLink",
+        "ミラー切替",
+        "ドア開閉",
+        "飲食物を持てる",
+        "写真・ポスター差替"
+      ],
+      "visits": null,
+      "favorites": 150262,
+      "publicationDate": "2023-03-17",
+      "updatedDate": "2026-10-02",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_0043cc43-931c-4c4e-87a0-2e0e4622d320/3/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
       "id": "105",
       "worldUrl": "https://vrchat.com/home/world/wrld_b25aef03-b5de-402e-8c19-01b85c34bfcc",
       "name": "Nordic Lakehouse Home 2․0",
@@ -94,6 +151,44 @@
       "publicationDate": "2022-06-26",
       "updatedDate": "2026-10-02",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_a2a55516-471c-4885-9b28-461aa4d439b9/5/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "181",
+      "worldUrl": "https://vrchat.com/home/world/wrld_269c119c-e270-4db6-97f4-ee2f5dd582c8",
+      "name": "ひとりのじかん",
+      "authorName": "maguro_",
+      "authorId": "usr_668205d7-2a32-445e-addc-79c87deb7ca0",
+      "description": "「1人で居たいけど、プラベに籠ってるって思われたくないな․․․」そんな時に使うワールドです。F9キーを押すと四面鏡が出てきます（デスクトップモードのみ）⁄Lofi girl 動画URL更新",
+      "capacity": "1",
+      "recommendedCapacity": "1",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1R（寝室 約3.4畳（5.6㎡）／天井高 約2.50m・実測目安）",
+      "layoutCategory": "1R",
+      "moods": [
+        "ミニマル"
+      ],
+      "facilities": [
+        "ベッド",
+        "ペン",
+        "ミラー",
+        "イベントカレンダー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム・天気予報表示"
+      ],
+      "visits": null,
+      "favorites": 6833,
+      "publicationDate": "2025-05-10",
+      "updatedDate": "2026-08-22",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_6ad5f386-bf44-44c9-bbad-43a5628ef6ac/2/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
       "status": "調査済"
@@ -141,6 +236,55 @@
       "publicationDate": "2024-12-02",
       "updatedDate": "2026-10-04",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_7b9fb4c3-7ea8-4384-877e-287f6ff774e7/23/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済"
+    },
+    {
+      "id": "395",
+      "worldUrl": "https://vrchat.com/home/world/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9",
+      "name": "薄暮",
+      "authorName": "真菰あんこ",
+      "authorId": "usr_9782540b-dc82-4608-b2b2-3f5a574b55e8",
+      "description": "少人数での雑談や小休憩、睡眠に。",
+      "capacity": "8",
+      "recommendedCapacity": "4",
+      "platform": [
+        "Quest",
+        "PC",
+        "iOS"
+      ],
+      "layoutType": "1K（部屋 約7.6畳（12.38㎡）／天井高 約2.70m・実測目安）",
+      "layoutCategory": "1K",
+      "moods": [
+        "モダン",
+        "ミニマル"
+      ],
+      "facilities": [
+        "ベッド",
+        "キッチン",
+        "トイレ",
+        "浴室",
+        "動画プレイヤー",
+        "ミラー",
+        "ペン",
+        "Avatar Sticker Camera",
+        "どこでもアニメーションシステム",
+        "ベッドコライダー",
+        "家具コライダー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "照明ON/OFF",
+        "アラーム・睡眠モード",
+        "環境音切替",
+        "飲食物を持てる"
+      ],
+      "visits": null,
+      "favorites": 6568,
+      "publicationDate": "2025-07-15",
+      "updatedDate": "2026-07-02",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_0d4a5208-cd4d-4fc5-92bc-e2712f231870/3/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
       "status": "調査済"
@@ -219,7 +363,10 @@
         "テレビ",
         "動画プレイヤー",
         "ミラー",
-        "ペン"
+        "ペン",
+        "ImagePad",
+        "時計・アラーム・天気表示",
+        "デスク"
       ],
       "gimmicks": [
         "照明ON/OFF",
@@ -265,7 +412,8 @@
         "コミュニケーションタグ"
       ],
       "gimmicks": [
-        "ミラー切替"
+        "ミラー切替",
+        "防音室"
       ],
       "visits": 243646,
       "favorites": 4142,
