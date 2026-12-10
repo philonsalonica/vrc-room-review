@@ -11,6 +11,7 @@
     layouts: new Set(),
     moods: new Set(),
     facilities: new Set(),
+    features: new Set(),
     platforms: new Set(),
     query: "",
     capacityMax: null,
@@ -27,9 +28,11 @@
     layoutFilter: document.getElementById("layout-filter"),
     moodFilter: document.getElementById("mood-filter"),
     facilityFilter: document.getElementById("facility-filter"),
+    featureFilter: document.getElementById("feature-filter"),
     layoutGroup: document.getElementById("layout-group"),
     moodGroup: document.getElementById("mood-group"),
     facilityGroup: document.getElementById("facility-group"),
+    featureGroup: document.getElementById("feature-group"),
     platformFilter: document.getElementById("platform-filter"),
     searchInput: document.getElementById("search-input"),
     capacityMax: document.getElementById("capacity-max"),
@@ -118,13 +121,15 @@
 
     await loadShots();
     updateStats();
+    renderNewListings();
+    loadNews();
     applyUrlParams();
     buildFilterOptions();
     render();
   }
 
   /**
-   * コラムなどからのリンク用：?facility=ミラー&platform=Quest&mood=北欧&layout=1R&cap=4&q=語句
+   * コラムなどからのリンク用：?facility=ミラー&feature=動画プレイヤー&platform=Quest&mood=北欧&layout=1R&cap=4&q=語句
    * 値は state に入れるだけで、HTMLには textContent / value 経由でしか出さない。
    */
   function applyUrlParams() {
@@ -137,6 +142,7 @@
     take("layout", state.layouts);
     take("mood", state.moods);
     take("facility", state.facilities);
+    take("feature", state.features);
     take("platform", state.platforms);
     const cap = parseInt(params.get("cap") || "", 10);
     if (Number.isFinite(cap) && cap > 0 && cap < 1000) {
@@ -163,17 +169,20 @@
     const layoutSet = new Set();
     const moodSet = new Set();
     const facilitySet = new Set();
+    const featureSet = new Set();
     const platformSet = new Set();
     state.all.forEach((w) => {
       if (w.layoutCategory) layoutSet.add(w.layoutCategory);
       (w.moods || []).forEach((m) => moodSet.add(m));
       (w.facilities || []).forEach((f) => facilitySet.add(f));
+      (w.features || []).forEach((f) => featureSet.add(f));
       (w.platform || []).forEach((p) => platformSet.add(p));
     });
 
     fillChips(els.layoutFilter, els.layoutGroup, layoutSet, state.layouts);
     fillChips(els.moodFilter, els.moodGroup, moodSet, state.moods);
     fillChips(els.facilityFilter, els.facilityGroup, facilitySet, state.facilities);
+    fillChips(els.featureFilter, els.featureGroup, featureSet, state.features);
 
     els.platformFilter.innerHTML = "";
     [...new Set([...platformSet, ...state.platforms])].sort().forEach((p) => {
@@ -206,18 +215,22 @@
     return state.all.filter((w) => {
       if (q) {
         const haystack = [w.name, w.authorName, w.description, w.layoutType,
-          ...(w.moods || []), ...(w.facilities || []), ...(w.gimmicks || [])]
+          ...(w.moods || []), ...(w.facilities || []), ...(w.features || []), ...(w.gimmicks || [])]
           .join(" ")
           .toLowerCase();
         if (!haystack.includes(q)) return false;
       }
 
-      // 間取り・雰囲気: 選んだどれかに当てはまる / 設備: 選んだものがすべてある
+      // 間取り・雰囲気: 選んだどれかに当てはまる / 設備・VRChat機能: 選んだものがすべてある
       if (state.layouts.size > 0 && !state.layouts.has(w.layoutCategory)) return false;
       if (state.moods.size > 0 && !(w.moods || []).some((m) => state.moods.has(m))) return false;
       if (state.facilities.size > 0) {
         const have = new Set(w.facilities || []);
         if (![...state.facilities].every((f) => have.has(f))) return false;
+      }
+      if (state.features.size > 0) {
+        const have = new Set(w.features || []);
+        if (![...state.features].every((f) => have.has(f))) return false;
       }
 
       if (state.platforms.size > 0) {
@@ -295,9 +308,96 @@
     return d ? `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日` : "";
   }
 
+  /* ---------------- 新着情報（お知らせ・新着物件） ---------------- */
+  const NEWS_MAX = 5;               // お知らせの表示件数
+  const NEW_LISTING_DAYS = 30;      // 「新着物件」に出す期間（掲載日から）
+  const NEW_BADGE_DAYS = 14;        // カードに「新着」バッジを付ける期間
+  const NEWS_LOCAL_URL_RE = /^(?:#[a-z0-9-]+|columns\/[a-z0-9-]+\.html(?:#[a-z0-9-]+)?|company\.html|index\.html\?[^\s"'<>]*)$/;
+
+  function daysSince(d) {
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.round((today - d) / 86400000);
+  }
+
+  function formatDate(d) {
+    return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
+  }
+
+  /** お知らせのリンク先。サイト内の決まった形のパスか、https:// だけを通す */
+  function newsUrl(value) {
+    const v = String(value || "").trim();
+    if (!v) return "";
+    if (NEWS_LOCAL_URL_RE.test(v)) return v;
+    return safeUrl(v);
+  }
+
+  function newsItemHtml(date, category, title, url) {
+    const cat = category ? `<span class="news-list__cat">${escapeHtml(category)}</span>` : "";
+    const body = url
+      ? `<a class="news-list__title" href="${escapeHtml(url)}"${/^https:/.test(url) ? ' target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(title)}</a>`
+      : `<span class="news-list__title">${escapeHtml(title)}</span>`;
+    const iso = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+    return `<li><time class="news-list__date" datetime="${iso}">${formatDate(date)}</time>${cat}${body}</li>`;
+  }
+
+  function showNewsSection() {
+    const sec = document.getElementById("news");
+    const a = document.getElementById("news-list");
+    const b = document.getElementById("new-listings");
+    if (!sec || !a || !b) return;
+    document.getElementById("news-col").hidden = a.children.length === 0;
+    document.getElementById("new-listings-col").hidden = b.children.length === 0;
+    sec.hidden = a.children.length === 0 && b.children.length === 0;
+  }
+
+  /** news.json（手で書くお知らせ）を読んで、新しい順に表示する */
+  async function loadNews() {
+    const box = document.getElementById("news-list");
+    if (!box) return;
+    try {
+      const res = await fetch("news.json", { cache: "no-store" });
+      if (!res.ok) throw new Error(String(res.status));
+      const payload = await res.json();
+      const items = (Array.isArray(payload.items) ? payload.items : [])
+        .map((it) => ({
+          date: parseDate(it && it.date),
+          category: String((it && it.category) || "").slice(0, 12),
+          title: String((it && it.title) || "").slice(0, 100),
+          url: newsUrl(it && it.url),
+        }))
+        .filter((it) => it.date && it.title)
+        .sort((x, y) => y.date - x.date)
+        .slice(0, NEWS_MAX);
+      box.innerHTML = items.map((it) => newsItemHtml(it.date, it.category, it.title, it.url)).join("");
+    } catch (err) {
+      box.innerHTML = "";
+    }
+    showNewsSection();
+  }
+
+  /** data.json の掲載日（listedAt）から、最近掲載した物件を並べる */
+  function renderNewListings() {
+    const box = document.getElementById("new-listings");
+    if (!box) return;
+    const items = state.all
+      .map((w) => ({ w, d: parseDate(w.listedAt) }))
+      .filter((x) => x.d && daysSince(x.d) <= NEW_LISTING_DAYS)
+      .sort((x, y) => y.d - x.d)
+      .slice(0, NEWS_MAX);
+    box.innerHTML = items.map(({ w, d }) => {
+      const sub = [w.layoutType, (w.moods || []).slice(0, 2).join("・")].filter(Boolean).join("／");
+      const title = `${w.name || "物件"}${sub ? `（${sub}）` : ""}`;
+      return newsItemHtml(d, "", title, `index.html?q=${encodeURIComponent(w.name || "")}#search`);
+    }).join("");
+    showNewsSection();
+  }
+
   /** 物件の特徴バッジ（データから機械的に付ける。評価はしない） */
   function badges(w, shots) {
     const out = [];
+    const listed = parseDate(w.listedAt);
+    if (listed && daysSince(listed) <= NEW_BADGE_DAYS) out.push(["新着", "badge--new"]);
     const pub = parseDate(w.publicationDate);
     const upd = parseDate(w.updatedDate);
     if (pub && monthsSince(pub) < 12) out.push(["築浅", "badge--new"]);
@@ -320,6 +420,7 @@
           items.map((t) => `<span class="tag ${cls}">${escapeHtml(t)}</span>`).join("")}</div>`
       : "";
     const facilitiesHtml = chipRow("設備", w.facilities, "");
+    const featuresHtml = chipRow("VRChat機能", w.features, "tag--feature");
     const gimmicksHtml = chipRow("ギミック", w.gimmicks, "tag--gimmick");
 
     // サムネイルはCSSのurl()ではなく<img>で表示する。
@@ -373,6 +474,7 @@
           </div>
 
           ${facilitiesHtml}
+          ${featuresHtml}
           ${gimmicksHtml}
 
           <div class="card__footer">
@@ -464,6 +566,7 @@
     state.layouts.clear();
     state.moods.clear();
     state.facilities.clear();
+    state.features.clear();
     state.platforms.clear();
     state.query = "";
     state.capacityMax = null;

@@ -57,6 +57,19 @@
   <p class="hero__updated" id="generated-at"></p>
 </section>
 
+<section class="news" id="news" aria-label="新着情報" hidden>
+  <div class="news__inner">
+    <div class="news__col" id="news-col">
+      <h2 class="news__heading">お知らせ</h2>
+      <ul class="news-list" id="news-list"></ul>
+    </div>
+    <div class="news__col" id="new-listings-col">
+      <h2 class="news__heading">新着物件</h2>
+      <ul class="news-list" id="new-listings"></ul>
+    </div>
+  </div>
+</section>
+
 <div class="layout" id="search">
   <aside class="filters" aria-label="絞り込み検索">
     <h2>条件を絞り込む</h2>
@@ -79,6 +92,11 @@
     <div class="filter-group" id="facility-group">
       <span class="filter-group__label">設備</span>
       <div class="chip-list" id="facility-filter"></div>
+    </div>
+
+    <div class="filter-group" id="feature-group">
+      <span class="filter-group__label">VRChat機能</span>
+      <div class="chip-list" id="feature-filter"></div>
     </div>
 
     <div class="filter-group">

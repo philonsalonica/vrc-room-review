@@ -1,0 +1,23 @@
+{
+  "_説明": "トップページの「お知らせ」。新しいものを items の先頭に足す。date は YYYY-MM-DD、url はサイト内パス（columns/xxx.html、#search など）か https:// のURL。表示は新しい順に5件まで。",
+  "items": [
+    {
+      "date": "2026-12-10",
+      "category": "コラム",
+      "title": "住まいのコラム「お部屋が重い・カクつくときの対処法まとめ」を公開しました",
+      "url": "columns/heavy-world.html"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "機能追加",
+      "title": "物件情報に「VRChat機能」の項目を追加し、動画プレイヤーやペンなどで絞り込めるようにしました",
+      "url": "#search"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "コラム",
+      "title": "住まいのコラム「ホームワールドの設定方法と、失敗しない「ホーム」の選び方」を公開しました",
+      "url": "columns/home-guide.html"
+    }
+  ]
+}
