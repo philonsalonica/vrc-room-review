@@ -1,5 +1,25 @@
 {
  "worlds": {
+  "wrld_269c119c-e270-4db6-97f4-ee2f5dd582c8": [
+   {
+    "src": "shots/wrld_269c119c-e270-4db6-97f4-ee2f5dd582c8/20a81eb30fee.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_269c119c-e270-4db6-97f4-ee2f5dd582c8/15a96ccea464.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_269c119c-e270-4db6-97f4-ee2f5dd582c8/b148530daf8b.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   }
+  ],
   "wrld_306830dc-afb6-457e-9b0d-b85445ec6f64": [
    {
     "src": "shots/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64/7e0f9f6e5e8f.webp",
@@ -152,6 +172,106 @@
     "w": 1280,
     "h": 720,
     "caption": "外観"
+   }
+  ],
+  "wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7": [
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/eb9aac3e3747.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ワールド機能説明"
+   },
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/76551b1b4083.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "エントランス正面"
+   },
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/9183dfdc9fc4.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ワールド設定パネル"
+   },
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/caa84b43e1cb.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/39a272d7b087.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/fa5f8829292e.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "客間"
+   },
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/1c9d2d077bed.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ベランダ"
+   },
+   {
+    "src": "shots/wrld_beddab1e-fee1-cafe-f00d-ca7c0dd1eca7/cf793f5e0d91.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   }
+  ],
+  "wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9": [
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/e5f44819db0f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "外観"
+   },
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/70da654c37ae.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "屋上"
+   },
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/b337311b3a94.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "室内"
+   },
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/8c1416d618fc.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ベッドサイド"
+   },
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/6ba24f9e1ebc.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "トイレ・シャワー"
+   },
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/99ece4177a79.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "キッチン"
+   },
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/3c0d08f94464.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "料理ギミック"
+   },
+   {
+    "src": "shots/wrld_c32244ce-b9c0-4371-983d-0d0867bdfde9/c0ae94318e9f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "椅子のコライダースイッチ(くまの人形)"
    }
   ],
   "wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58": [
