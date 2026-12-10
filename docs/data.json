@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:03:56+00:00",
+  "generatedAt": "2026-12-10T09:46:02+00:00",
   "count": 9,
   "listings": [
     {
@@ -24,9 +24,7 @@
       ],
       "facilities": [
         "こたつ",
-        "動画プレイヤー",
         "ミラー",
-        "ペン",
         "ベランダ",
         "トイレ",
         "洗面所",
@@ -34,12 +32,15 @@
         "キッチン",
         "テレビ",
         "布団",
+        "カレンダー"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
         "ImagePad",
-        "カレンダー",
         "イベントカレンダー",
         "AvatarNow"
       ],
-      "features": [],
       "gimmicks": [
         "照明ON/OFF",
         "飲食物を持てる",
@@ -53,7 +54,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_ec42666e-76cf-44ea-a3f5-ad89e764309d/2/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "102",
@@ -84,21 +86,22 @@
         "ベランダ",
         "本棚",
         "テレビ",
-        "動画プレイヤー",
-        "ペン",
         "ミラー",
         "ボードゲーム",
+        "インターホン"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
         "チャットパネル",
         "アートビューア",
         "PolygonLoading",
         "家具コライダー",
-        "コミュニケーションタグ"
-      ],
-      "features": [],
-      "gimmicks": [
+        "コミュニケーションタグ",
         "音声チャンネル設定",
-        "来客チャイム",
-        "AudioLink",
+        "AudioLink"
+      ],
+      "gimmicks": [
         "ミラー切替",
         "ドア開閉",
         "飲食物を持てる",
@@ -111,7 +114,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_0043cc43-931c-4c4e-87a0-2e0e4622d320/3/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "105",
@@ -139,12 +143,13 @@
         "ダイニング",
         "浴室",
         "トイレ",
-        "動画プレイヤー",
         "ミラー",
-        "ペン",
         "暖炉"
       ],
-      "features": [],
+      "features": [
+        "動画プレイヤー",
+        "ペン"
+      ],
       "gimmicks": [
         "照明ON/OFF",
         "ミラー切替"
@@ -156,7 +161,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_a2a55516-471c-4885-9b28-461aa4d439b9/5/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "181",
@@ -179,14 +185,16 @@
       ],
       "facilities": [
         "ベッド",
+        "ミラー"
+      ],
+      "features": [
         "ペン",
-        "ミラー",
         "イベントカレンダー"
       ],
-      "features": [],
       "gimmicks": [
         "ミラー切替",
-        "アラーム・天気予報表示"
+        "アラーム",
+        "天気予報表示"
       ],
       "visits": null,
       "favorites": 6833,
@@ -195,7 +203,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_6ad5f386-bf44-44c9-bbad-43a5628ef6ac/2/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "384",
@@ -223,12 +232,13 @@
         "キッチン",
         "ダイニング",
         "テレビ",
-        "動画プレイヤー",
         "ミラー",
-        "ペン",
         "麻雀卓"
       ],
-      "features": [],
+      "features": [
+        "動画プレイヤー",
+        "ペン"
+      ],
       "gimmicks": [
         "照明ON/OFF",
         "ミラー切替",
@@ -243,7 +253,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_7b9fb4c3-7ea8-4384-877e-287f6ff774e7/23/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "395",
@@ -270,19 +281,21 @@
         "キッチン",
         "トイレ",
         "浴室",
+        "ミラー"
+      ],
+      "features": [
         "動画プレイヤー",
-        "ミラー",
         "ペン",
         "Avatar Sticker Camera",
         "どこでもアニメーションシステム",
         "ベッドコライダー",
         "家具コライダー"
       ],
-      "features": [],
       "gimmicks": [
         "ミラー切替",
         "照明ON/OFF",
-        "アラーム・睡眠モード",
+        "アラーム",
+        "睡眠モード",
         "環境音切替",
         "飲食物を持てる"
       ],
@@ -293,7 +306,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_0d4a5208-cd4d-4fc5-92bc-e2712f231870/3/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "740",
@@ -320,14 +334,15 @@
         "庭",
         "ダイニング",
         "ミラー",
-        "ペン",
-        "動画プレイヤー",
         "テレビ",
         "本棚",
         "デスク",
         "縁側"
       ],
-      "features": [],
+      "features": [
+        "ペン",
+        "動画プレイヤー"
+      ],
       "gimmicks": [
         "ミラー切替",
         "季節演出",
@@ -340,7 +355,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_345cd686-1f94-4ecd-982f-d7bcd542da3a/3/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "1726",
@@ -368,15 +384,18 @@
       "facilities": [
         "ベッド",
         "テレビ",
-        "動画プレイヤー",
         "ミラー",
-        "ペン",
-        "ImagePad",
-        "時計・アラーム・天気表示",
+        "時計",
         "デスク"
       ],
-      "features": [],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
+        "ImagePad"
+      ],
       "gimmicks": [
+        "アラーム",
+        "天気予報表示",
         "照明ON/OFF",
         "天候切替",
         "ミラー切替"
@@ -388,7 +407,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_a2c39ed7-069b-43f0-bbda-4a638e25a5fc/15/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     },
     {
       "id": "2361",
@@ -413,13 +433,14 @@
       "facilities": [
         "ベッド",
         "ソファ",
+        "ミラー"
+      ],
+      "features": [
         "動画プレイヤー",
-        "ミラー",
         "ペン",
         "ImagePad",
         "コミュニケーションタグ"
       ],
-      "features": [],
       "gimmicks": [
         "ミラー切替",
         "防音室"
@@ -431,7 +452,8 @@
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_cb1b2277-2e3c-405c-8ce7-09ace0146ade/5/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
-      "status": "調査済"
+      "status": "調査済",
+      "listedAt": ""
     }
   ]
 }
