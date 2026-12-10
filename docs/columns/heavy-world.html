@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お部屋が重いときの対処法 | 住まいのコラム | VRCルーム探訪</title>
+<meta name="description" content="VRChatのワールドが重い・カクつくときの対処法。アバターの表示設定、ミラー、インスタンスの選び方、画質設定、PCの設定、キャッシュ削除までを不動産サイト風にご紹介します。">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar__inner">
+    <span>VR不動産ポータル</span>
+    <span class="topbar__sep" aria-hidden="true">｜</span>
+    <span>掲載物件はすべて<b>家賃0円</b>・<b>仲介手数料0円</b></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="../index.html">
+      <img class="site-brand__mark" src="../img/logo-mark.webp" alt="" width="200" height="141">
+      <span class="site-brand__text">
+        <span class="site-title">VRCルーム探訪</span>
+        <span class="site-tagline">VRChatの「お部屋」系ワールド 物件検索サイト</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="サイト内メニュー">
+      <a href="../index.html#search">物件をさがす</a>
+      <a href="../index.html#flow">内見の流れ</a>
+      <a href="../index.html#faq">よくある質問</a>
+      <a href="../index.html#about">当サイトについて</a>
+      <a href="index.html" aria-current="page">住まいのコラム</a>
+      <a href="../company.html">会社案内</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="article-page">
+  <nav class="breadcrumb" aria-label="現在地">
+    <ol>
+      <li><a href="../index.html">トップ</a></li>
+      <li><a href="index.html">住まいのコラム</a></li>
+      <li aria-current="page">お部屋が重いときの対処法</li>
+    </ol>
+  </nav>
+
+  <article class="article">
+    <header class="article__header">
+      <p class="article__category">快適な暮らしのメンテナンス</p>
+      <h1 class="article__title">お部屋が重い・カクつくときの<br>対処法まとめ</h1>
+      <p class="article__meta"><time datetime="2026-12-10">2026年12月10日</time>　文：ブイチャ不動産 編集部</p>
+      <p class="article__lead">せっかくの素敵な物件も、動きがカクカクしていては落ち着いて暮らせません。「重い」の原因は、物件そのものだけとは限りません。今回は、すぐにできる対処から設定の見直しまで、快適な住まいを取り戻すためのメンテナンス方法をご紹介します。</p>
+    </header>
+
+    <nav class="toc" aria-label="目次">
+      <p class="toc__title">目次</p>
+      <ol>
+        <li><a href="#cause">「重い」の原因は3つ</a></li>
+        <li><a href="#quick">まずはここから：すぐできる対処</a></li>
+        <li><a href="#avatar">同居人（アバター）の負荷を減らす</a></li>
+        <li><a href="#graphics">内装（画質）の設定を見直す</a></li>
+        <li><a href="#pc">お住まいの環境（PC）を整える</a></li>
+        <li><a href="#cache">キャッシュの削除について</a></li>
+        <li><a href="#qa">よくあるご質問</a></li>
+      </ol>
+    </nav>
+
+    <section class="article__section" id="cause">
+      <h2>「重い」の原因は3つ</h2>
+      <p>VRChatが重くなる原因は、大きく分けて次の3つです。どれが原因かによって、効く対処が変わります。</p>
+      <table class="spec-table">
+        <caption>重さの原因を住まいに例えると</caption>
+        <thead><tr><th scope="col">原因</th><th scope="col">例えると</th><th scope="col">よくある例</th></tr></thead>
+        <tbody>
+          <tr><td>ワールド</td><td>物件そのもの</td><td>ミラーや動画プレイヤーが多い、広くて作り込まれている</td></tr>
+          <tr><td>アバター</td><td>同居人・来客</td><td>人数が多い、重いアバターの人がいる</td></tr>
+          <tr><td>PC・回線</td><td>お住まいの環境</td><td>省電力設定になっている、ほかのアプリが動いている</td></tr>
+        </tbody>
+      </table>
+      <p>お部屋系のワールドは小さく作られていることが多いため、重さの原因は物件よりも「人（アバター）」と「ミラー」であることがよくあります。</p>
+    </section>
+
+    <section class="article__section" id="quick">
+      <h2>まずはここから：すぐできる対処</h2>
+      <dl class="checklist">
+        <div>
+          <dt>ミラーを消す</dt>
+          <dd>ミラーは、映る範囲をもう一度描くため負荷が大きい設備です。使っていないときは消し、使うときも「LQ」などの軽い表示に切り替えましょう。設定の「Graphics」にある「Mirror Resolution」を下げるのも効果的です。</dd>
+        </div>
+        <div>
+          <dt>人の少ない部屋に移る</dt>
+          <dd>同じ物件でも、人数が少ないインスタンスほど軽くなります。内見やくつろぎ目的なら、自分専用（Invite）の部屋を作るのがおすすめです。</dd>
+        </div>
+        <div>
+          <dt>使っていない設備を止める</dt>
+          <dd>再生していない動画プレイヤーや、パーティクルが多い演出は止めておきましょう。</dd>
+        </div>
+        <div>
+          <dt>地域（リージョン）を確かめる</dt>
+          <dd>声が遅れる・人の動きがワープするのは、通信の遅れが原因のことがあります。インスタンスを作るときは、近い地域（日本なら Japan）を選びましょう。</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="article__section" id="avatar">
+      <h2>同居人（アバター）の負荷を減らす</h2>
+      <p>人が多い場所で重くなるときは、アバターの表示設定を見直すのがいちばん効果的です。設定画面上部の検索欄（Search for settings）に、下の項目名を入れると早く見つかります。</p>
+      <ol class="steps">
+        <li>
+          <h3>重いアバターを表示しない</h3>
+          <p>「Block Poorly Optimized Avatars」で、表示するアバターの最低ランクを決めます。VRChatのヘルプでは、まず「Medium」を試すことがすすめられています。すぐ下の「Maximum Download Size」「Maximum Uncompressed Size」で、容量の大きすぎるアバターを読み込まないようにもできます。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/heavy-world/01-avatar-optimizations.webp" alt="Avatar OptimizationsのBlock Poorly Optimized Avatarsなどの設定" decoding="async">
+        <figcaption>「Avatar Optimizations」の「Block Poorly Optimized Avatars」（初期値は Don't Block）</figcaption>
+      </figure>
+        </li>
+        <li>
+          <h3>遠くの人・多すぎる人を隠す</h3>
+          <p>「Avatar Culling」では、一定の距離より遠いアバターを隠す「Hide Avatars Beyond」や、表示する人数の上限「Maximum Shown Avatars」を決められます。混み合った場所で効果的です。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/heavy-world/02-avatar-culling.webp" alt="Avatar CullingのHide Avatars Beyond、Maximum Shown Avatarsなどの設定" decoding="async">
+        <figcaption>「Avatar Culling」で距離と人数の上限を設定</figcaption>
+      </figure>
+        </li>
+        <li>
+          <h3>困ったときは「セーフモード」</h3>
+          <p>急に重くなって操作もままならないときは、セーフモードで周りのアバターを一時的にすべて止められます。落ち着いたら元に戻しましょう。</p>
+        </li>
+      </ol>
+      <div class="note">
+        <p class="note__title">ご近所づきあいのコツ</p>
+        <p>表示を制限すると、相手のアバターは簡易表示（Impostor など）になります。フレンドのアバターだけはきちんと見たいときは、「Avatar Culling」の「Always Show Friend Avatars」をオンに。「Allow override with "Show Avatar"」がオンなら、相手のメニューから個別に「Show Avatar」で表示することもできます。</p>
+      </div>
+    </section>
+
+    <section class="article__section" id="graphics">
+      <h2>内装（画質）の設定を見直す</h2>
+      <p>PC版では、設定の「Graphics」で、画質のプリセット（Quality Preset）、アンチエイリアス（Anti-Aliasing）、ミラーの解像度（Mirror Resolution）、影（Shadows）、遠くの物の描き込み（Level of Detail）などを変えられます。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/heavy-world/03-graphics.webp" alt="GraphicsのQuality Preset、Mirror Resolutionなどの設定" decoding="async">
+        <figcaption>「Graphics」の画質設定（PC版）</figcaption>
+      </figure>
+      <p>ただし、効き目は物件によって大きく違います。VRChatの説明によると、広い屋外のワールドほど効果が大きく、照明が焼き込まれた小さな屋内のワールドではほとんど変わりません。お部屋系の物件で重いときは、画質よりも先に、アバターとミラーを見直すのが近道です。</p>
+    </section>
+
+    <section class="article__section" id="pc">
+      <h2>お住まいの環境（PC）を整える</h2>
+      <dl class="checklist">
+        <div>
+          <dt>電源プラン</dt>
+          <dd>Windowsの電源プランが「省電力」になっていると、本来の性能が出ません。高パフォーマンス寄りの設定にしましょう。ノートPCは電源につないで使うのがおすすめです。</dd>
+        </div>
+        <div>
+          <dt>ほかのアプリ</dt>
+          <dd>ブラウザのタブや録画・配信ソフトなど、使っていないアプリを閉じましょう。</dd>
+        </div>
+        <div>
+          <dt>VRのリフレッシュレート</dt>
+          <dd>VRで遊んでいてGPUが苦しいときは、SteamVRの設定でリフレッシュレートを下げると安定することがあります。</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="article__section" id="cache">
+      <h2>キャッシュの削除について</h2>
+      <p>設定の「Debug」→「Managed Cached Data」にある「Clear Content Cache」で、ダウンロード済みのワールドやアバターのデータを消せます。読み込みが途中で止まる、表示がおかしいといった不具合には効くことがあります。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/heavy-world/04-clear-cache.webp" alt="DebugのManaged Cached DataにあるClear Content Cache" decoding="async">
+        <figcaption>Debugの「Clear Content Cache」</figcaption>
+      </figure>
+      <p>ただし、キャッシュの削除は「重さを直すボタン」ではありません。消したあとは物件をもう一度ダウンロードするため、次に入るときはかえって時間がかかります。不具合が出たときの最終手段として覚えておきましょう。</p>
+    </section>
+
+    <section class="article__section" id="qa">
+      <h2>よくあるご質問</h2>
+      <div class="faq">
+        <details>
+          <summary>軽い物件を探す方法はありますか？</summary>
+          <p>Quest（Android）に対応した物件は、スマホ向けの性能に合わせて作られているため、比較的軽いことが多いです。<a href="../index.html?platform=Quest#search">Quest対応の物件をさがす</a></p>
+        </details>
+        <details>
+          <summary>ひとりで入っても重いのはなぜですか？</summary>
+          <p>物件そのものが重いか、PCの設定に原因があると考えられます。ミラーを消す、画質を下げる、電源プランを確かめる、の順に試してみてください。</p>
+        </details>
+        <details>
+          <summary>自分のアバターが重いと言われました</summary>
+          <p>アバターのパフォーマンスランクは、アバター選択画面などで確認できます。周りの方に快適に過ごしてもらうために、軽いアバターや軽量化した衣装に着替えるのもひとつの方法です。</p>
+        </details>
+      </div>
+    </section>
+
+    <aside class="article__cta">
+      <p>快適に過ごせるお部屋を見つけましょう。</p>
+      <a class="hero__cta" href="../index.html#search">物件をさがす</a>
+    </aside>
+
+    <p class="article__note">※ 記事の内容は2026年12月時点のものです。メニューの名称や配置は、VRChatのアップデートや言語設定によって変わることがあります。<br>参考：<a href="https://help.vrchat.com/hc/en-us/articles/10292084930323-I-m-experiencing-performance-issues-heavy-frame-drops" target="_blank" rel="noopener noreferrer">VRChat Help「I'm experiencing performance issues / heavy frame drops」</a>、<a href="https://docs.vrchat.com/docs/vrchat-configuration-window" target="_blank" rel="noopener noreferrer">VRChat Docs「VRChat Performance Options」</a>、<a href="https://wiki.vrchat.com/wiki/Troubleshooting" target="_blank" rel="noopener noreferrer">VRChat Wiki「Troubleshooting」</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="company">
+      <img class="company__logo" src="../img/logo-white.webp" alt="ブイチャ不動産 VRC REAL ESTATE" width="300" height="217">
+      <h2 class="company__title">会社概要</h2>
+      <dl class="company__table">
+        <div><dt>商号</dt><dd>ブイチャ不動産</dd></div>
+        <div><dt>所在地</dt><dd>インターネットのどこか</dd></div>
+        <div><dt>定休日</dt><dd>なし</dd></div>
+        <div><dt>取扱物件</dt><dd>VRChatのルームワールド</dd></div>
+        <div><dt>仲介手数料</dt><dd>0円</dd></div>
+        <div><dt>お問い合わせ</dt><dd><a href="https://x.com/PhilonSalonica" target="_blank" rel="noopener noreferrer">X @PhilonSalonica</a></dd></div>
+        <div><dt>宅建業免許</dt><dd>なし</dd></div>
+      </dl>
+      <p class="company__more"><a href="../company.html">会社案内・コーポレートメッセージ →</a></p>
+    </div>
+    <div class="site-footer__notes">
+      <p>当サイトは不動産情報サイトのパロディです。実在の不動産物件・不動産事業者とは一切関係ありません。掲載物件はすべてVRChat内のワールドで、実際に住むことはできません。</p>
+      <p>掲載情報はVRChatのデータと運営者の現地調査に基づきます。各ワールドの詳細・訪問はVRChat内から行ってください。</p>
+      <p class="site-footer__copy">© ブイチャ不動産 ／ VRCルーム探訪</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../columns.js"></script>
+</body>
+</html>

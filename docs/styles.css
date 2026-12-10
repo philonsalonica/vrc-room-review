@@ -789,3 +789,4 @@ button.btn { font-family: inherit; }
   .spec-table th, .spec-table td { padding: 8px; }
   .column-list { grid-template-columns: 1fr; }
 }
+.article__section .spec-table + p { margin-top: 1em; }
