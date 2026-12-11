@@ -410,10 +410,9 @@
   }
 
   function renderCard(w) {
-    const capacity = extractNumber(w.capacity);
-    const recommended = extractNumber(w.recommendedCapacity);
+    // 定員は推奨人数（recommendedCapacity）。数値でなければワールドの定員（capacity）を使う
+    const capacity = extractNumber(w.recommendedCapacity) ?? extractNumber(w.capacity);
     const capacityText = capacity !== null ? `${capacity}名` : (w.capacity || "");
-    const capacityNote = recommended !== null ? `（ゆったり過ごせるのは${recommended}名まで）` : "";
     const platformText = (w.platform || []).join(" / ");
     const chipRow = (label, items, cls) => (items && items.length)
       ? `<div class="card__tags"><span class="card__tags-label">${escapeHtml(label)}</span>${
@@ -465,7 +464,7 @@
 
           <div class="spec-table">
             ${specRow("間取り", w.layoutType)}
-            ${specRow("定員", capacityText, capacityNote)}
+            ${specRow("定員", capacityText)}
             ${specRow("築年数", built, builtNote)}
             ${specRow("最終リフォーム", formatYmd(w.updatedDate))}
             ${specRow("交通", "ポータルから徒歩0分")}
