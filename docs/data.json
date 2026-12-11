@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T00:29:56+00:00",
-  "count": 9,
+  "generatedAt": "2026-12-11T11:43:32+00:00",
+  "count": 13,
   "listings": [
     {
       "id": "5",
@@ -56,6 +56,55 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": ""
+    },
+    {
+      "id": "96",
+      "worldUrl": "https://vrchat.com/home/world/wrld_b8562984-4c23-4374-9421-47e1495de24b",
+      "name": "for Two",
+      "authorName": "green101",
+      "authorId": "usr_861b05f0-f93e-4dda-a151-0c9225cf76a8",
+      "description": "2人きりでゆったりくつろげるワールドです",
+      "capacity": "4",
+      "recommendedCapacity": "2",
+      "platform": [
+        "PC"
+      ],
+      "layoutType": "1R（寝室 約13.6畳（22.08㎡）／天井高 約2.85m・実測目安）",
+      "layoutCategory": "1R",
+      "moods": [
+        "夜景",
+        "ミニマル"
+      ],
+      "facilities": [
+        "ベッド",
+        "本棚",
+        "デスク",
+        "ミラー",
+        "時計",
+        "テレビ",
+        "ゲーミングPC"
+      ],
+      "features": [
+        "ImagePad",
+        "動画プレイヤー",
+        "Join Log",
+        "どこでもアニメーションシステム",
+        "ベッドコライダー"
+      ],
+      "gimmicks": [
+        "季節演出",
+        "天候切替",
+        "環境音切替"
+      ],
+      "visits": null,
+      "favorites": 68801,
+      "publicationDate": "2024-09-06",
+      "updatedDate": "2026-07-12",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_d752eeda-3429-4e6a-8531-8522b613cfb9/8/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-11"
     },
     {
       "id": "102",
@@ -163,6 +212,64 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": ""
+    },
+    {
+      "id": "114",
+      "worldUrl": "https://vrchat.com/home/world/wrld_05a179cd-bda9-464f-bf91-3597cfa6e27f",
+      "name": "お風呂のある部屋 YUTOROOM -ゆとるーむ-",
+      "authorName": "narazaka",
+      "authorId": "usr_bc62f4df-3c06-4c5a-b879-ac6f098d8e58",
+      "description": "最高の風呂体験とチルワールド。左手トリガー2回押しでメニュー。「メニュー≻ツール≻物理体感システム≻Pickup物理」が楽しいかも！",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1LDK（リビング 約9.1畳（14.82㎡）／ダイニングキッチン 約15.3畳（24.8㎡）／寝室 約11.8畳（19.14㎡）／脱衣所 約3.7畳（6.0㎡）／浴室 約11.1畳（18.06㎡）／天井高 約2.45m・実測目安）",
+      "layoutCategory": "1LDK",
+      "moods": [
+        "モダン",
+        "銭湯"
+      ],
+      "facilities": [
+        "トイレ",
+        "庭",
+        "ベッド",
+        "キッチン",
+        "ダイニング",
+        "ソファ",
+        "洗面所",
+        "浴室",
+        "BBQコンロ",
+        "ビニールプール",
+        "洗濯機",
+        "テレビ"
+      ],
+      "features": [
+        "ペン",
+        "インスタンス情報パネル",
+        "動画プレイヤー",
+        "ベッドコライダー",
+        "撮影機能"
+      ],
+      "gimmicks": [
+        "シャワー・水",
+        "照明ON/OFF",
+        "飲食物を持てる",
+        "ミラー切替",
+        "睡眠モード",
+        "環境音切替"
+      ],
+      "visits": null,
+      "favorites": 33453,
+      "publicationDate": "2023-09-22",
+      "updatedDate": "2026-09-17",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9d8ccee1-d2a0-4247-91e7-cb5b47cf866b/5/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-11"
     },
     {
       "id": "181",
@@ -310,6 +417,55 @@
       "listedAt": ""
     },
     {
+      "id": "441",
+      "worldUrl": "https://vrchat.com/home/world/wrld_38bccc59-ca0d-42e0-b2c4-39aa532cf98f",
+      "name": "lumes",
+      "authorName": "おとりとり",
+      "authorId": "usr_462b51c5-9487-4fe4-a52f-e22409990bf2",
+      "description": "ちいさな夜の隠れ家",
+      "capacity": "16",
+      "recommendedCapacity": "8",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "メゾネット1L（リビング 約9.9畳（16.06㎡）／広縁 約0.6畳（1.08㎡）／寝室 約3.3畳（5.42㎡）／天井高 約4.20m・実測目安）",
+      "layoutCategory": "メゾネット1L",
+      "moods": [
+        "インダストリアル"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "テレビ",
+        "本棚",
+        "ミラー",
+        "時計"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
+        "Join Log",
+        "ベッドコライダー"
+      ],
+      "gimmicks": [
+        "照明ON/OFF",
+        "座れる",
+        "ミラー切替",
+        "環境音切替",
+        "Post Processing切替"
+      ],
+      "visits": null,
+      "favorites": 3988,
+      "publicationDate": "2026-06-26",
+      "updatedDate": "2026-06-28",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_8f0990ad-739c-4100-9456-a58fbaf2e72c/2/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-11"
+    },
+    {
       "id": "740",
       "worldUrl": "https://vrchat.com/home/world/wrld_b03ddfbb-8bbb-47b2-8ac3-75f4b5964600",
       "name": "古民家ドッグラン",
@@ -357,6 +513,61 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": ""
+    },
+    {
+      "id": "1685",
+      "worldUrl": "https://vrchat.com/home/world/wrld_ca279a32-b7b8-400a-bd7f-2852cb7747c2",
+      "name": "Takamiya's SafeRoom ~for Two~",
+      "authorName": "高宮遠子",
+      "authorId": "usr_eae805fe-6f52-4427-bd4a-6413ccdb8805",
+      "description": "小さな暗めのセーフルーム。2人まで入れる。 設備もスペースも限られているが、十分休むことは出来るだろう。 ⁄⁄⁄ VizVid、QvPen、ベッドミラー、ナイトモード、目覚まし機能、食事、お風呂もシャワーも。 ⁄ 3⁄6⁄26：お部屋を模様替え。だいぶ変わった。 ⁄ 3⁄14⁄26：安全対策を導入。荒らしよ滅びろ。 ⁄ 7⁄27⁄26：LTCGI Lets gooooooooooooo ⁄⁄⁄ Troublesome users have been world-banned․",
+      "capacity": "4",
+      "recommendedCapacity": "2",
+      "platform": [
+        "PC"
+      ],
+      "layoutType": "1R（寝室 約9.4畳（15.34㎡）／天井高 約2.40m・実測目安）",
+      "layoutCategory": "1R",
+      "moods": [
+        "ミニマル",
+        "ホテル"
+      ],
+      "facilities": [
+        "キッチン",
+        "ベッド",
+        "ダイニング",
+        "浴室",
+        "トイレ",
+        "時計",
+        "カレンダー",
+        "テレビ",
+        "冷蔵庫",
+        "洗濯機"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ニュース表示",
+        "ペン",
+        "Join Log",
+        "ベッドコライダー"
+      ],
+      "gimmicks": [
+        "アラーム",
+        "ミラー切替",
+        "天気予報表示",
+        "ドア開閉",
+        "カーテン開閉",
+        "睡眠モード"
+      ],
+      "visits": null,
+      "favorites": 1083,
+      "publicationDate": "2025-10-05",
+      "updatedDate": "2026-11-11",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9a1cf817-e955-475d-9b5f-cd9ed7c86a51/5/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-11"
     },
     {
       "id": "1726",
