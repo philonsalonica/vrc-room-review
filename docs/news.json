@@ -2,6 +2,12 @@
   "_説明": "トップページの「お知らせ」。新しいものを items の先頭に足す。date は YYYY-MM-DD、url はサイト内パス（columns/xxx.html、#search など）か https:// のURL。表示は新しい順に5件まで。",
   "items": [
     {
+      "date": "2026-12-11",
+      "category": "コラム",
+      "title": "住まいのコラム「気になる物件を見失わない「お気に入り」の使い方と、リストの整理術」を公開しました",
+      "url": "columns/favorites.html"
+    },
+    {
       "date": "2026-12-10",
       "category": "コラム",
       "title": "住まいのコラム「お部屋が重い・カクつくときの対処法まとめ」を公開しました",
