@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T00:29:54+00:00",
-  "count": 13,
+  "generatedAt": "2026-12-12T02:35:12+00:00",
+  "count": 17,
   "listings": [
     {
       "id": "5",
@@ -56,6 +56,120 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": ""
+    },
+    {
+      "id": "23",
+      "worldUrl": "https://vrchat.com/home/world/wrld_0c4289fb-1396-42f1-9308-f756239d6604",
+      "name": "だらけスタートルーム ⁄ The Lazy Log-in",
+      "authorName": "ひやかけ⁄Hiyakake",
+      "authorId": "usr_1112c7a7-0532-4fbf-8fee-516acc71756d",
+      "description": "「VRCを楽しむあなたへ。ここは、だらけるためのスタート地点。」 フレンドと過ごすのも、1人でくつろぐのも自由。 ⁄ ＂For those who want to enjoy VRC without moving this is your starting point for laziness․＂ Whether you're hanging out with friends or relaxing alone‚ it's up to you․",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1S（寝室 約6.5畳（10.62㎡）／納戸 約0.8畳（1.44㎡）／天井高 約2.20m・実測目安）",
+      "layoutCategory": "1S",
+      "moods": [
+        "ミニマル",
+        "雨"
+      ],
+      "facilities": [
+        "ベッド",
+        "時計",
+        "ミラー",
+        "ボードゲーム",
+        "コーヒーメーカー"
+      ],
+      "features": [
+        "イベントカレンダー",
+        "おやすみ伝言板",
+        "AvatarNow",
+        "Join Log",
+        "どこでもアニメーションシステム",
+        "動画プレイヤー",
+        "ペン",
+        "ベッドコライダー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム",
+        "睡眠モード",
+        "防音室",
+        "写真・ポスター差替",
+        "飲食物を持てる",
+        "環境音切替"
+      ],
+      "visits": null,
+      "favorites": 16375,
+      "publicationDate": "2025-01-08",
+      "updatedDate": "2026-06-18",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_c74ffcf0-51fa-4e6c-aa44-208ec70bda27/5/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-12"
+    },
+    {
+      "id": "65",
+      "worldUrl": "https://vrchat.com/home/world/wrld_1e0e3667-af03-4ce2-9399-30014a109c48",
+      "name": "Cozy Calm",
+      "authorName": "~Sam",
+      "authorId": "usr_321ab97e-6e62-404f-9811-548d684fd7e1",
+      "description": "It's Halloweenǃ A warm inviting home with plenty of comfortable spots set in a rainy neighborhood․ Complete with Mirrors‚ video Player‚ pens‚ coffee and gamesǃ",
+      "capacity": "48",
+      "recommendedCapacity": "48",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "4LDK+庭（ダイニングキッチン 約16.9畳（27.38㎡）／一階リビング 約9.9畳（16.09㎡）／地下室 約4.1畳（6.75㎡）／サンルーム 約2.5畳（4.2㎡）／タイニーハウス 約5.4畳（8.75㎡）／二階リビング 約6.6畳（10.72㎡）／天井高 約3.45m・実測目安）",
+      "layoutCategory": "4LDK+庭",
+      "moods": [
+        "ナチュラル"
+      ],
+      "facilities": [
+        "ソファ",
+        "テレビ",
+        "本棚",
+        "キッチン",
+        "ダイニング",
+        "ベッド",
+        "トイレ",
+        "洗面所",
+        "ミラー",
+        "庭",
+        "布団",
+        "浴室",
+        "ボードゲーム"
+      ],
+      "features": [
+        "ワールド設定パネル",
+        "動画プレイヤー",
+        "ペン",
+        "ミニゲーム",
+        "家具コライダー"
+      ],
+      "gimmicks": [
+        "VIPルーム",
+        "天候切替",
+        "座れる",
+        "ミラー切替",
+        "照明ON/OFF",
+        "Post Processing切替"
+      ],
+      "visits": null,
+      "favorites": 152900,
+      "publicationDate": "2024-03-29",
+      "updatedDate": "2026-10-02",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_5642b229-cc12-4601-b181-7cdfc1bf38fb/7/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-12"
     },
     {
       "id": "96",
@@ -272,6 +386,69 @@
       "listedAt": "2026-12-11"
     },
     {
+      "id": "126",
+      "worldUrl": "https://vrchat.com/home/world/wrld_0cac12b7-dec7-422f-9195-f9fa1a4202fe",
+      "name": "caferoom",
+      "authorName": "鬼くらげ【きくらげ】",
+      "authorId": "usr_291f310d-aad3-4590-87ae-9ea49afa30d3",
+      "description": "お家でカフェを楽しめるQuest対応ワールドです。寝室は中にいる人の声が外に聞こえなくなっています。This is a Quest compatible world where you can enjoy a cafe at home․ The voices of people inside the bedroom cannot be heard outside․",
+      "capacity": "48",
+      "recommendedCapacity": "24",
+      "platform": [
+        "Quest",
+        "PC",
+        "iOS"
+      ],
+      "layoutType": "2LDK（リビングダイニング 約13.3畳（21.7㎡）／和室 約4.7畳（7.7㎡）／寝室 約9.8畳（15.92㎡）／ベランダ 約10.4畳（17.0㎡）／天井高 約2.65m・実測目安）",
+      "layoutCategory": "2LDK",
+      "moods": [
+        "モダン",
+        "和風"
+      ],
+      "facilities": [
+        "ソファ",
+        "こたつ",
+        "キッチン",
+        "ベッド",
+        "浴室",
+        "洗面所",
+        "トイレ",
+        "ミラー",
+        "時計",
+        "洗濯機",
+        "Join Log",
+        "麻雀卓",
+        "ボードゲーム"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
+        "イベントカレンダー",
+        "ImagePad",
+        "どこでもアニメーションシステム",
+        "ベッドコライダー",
+        "AudioLink"
+      ],
+      "gimmicks": [
+        "季節演出",
+        "アラーム",
+        "ミラー切替",
+        "ドア開閉",
+        "飲食物を持てる",
+        "バイノーラルサウンド切替",
+        "睡眠モード"
+      ],
+      "visits": null,
+      "favorites": 18407,
+      "publicationDate": "2024-07-15",
+      "updatedDate": "2026-09-13",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_3f38d12f-15d0-489d-9c0f-7b72d65d8be2/18/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-12"
+    },
+    {
       "id": "181",
       "worldUrl": "https://vrchat.com/home/world/wrld_269c119c-e270-4db6-97f4-ee2f5dd582c8",
       "name": "ひとりのじかん",
@@ -464,6 +641,51 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": "2026-12-11"
+    },
+    {
+      "id": "606",
+      "worldUrl": "https://vrchat.com/home/world/wrld_445a04d4-3aa4-4673-abeb-5879aa78d23a",
+      "name": "雨灯 - AMEAKARI -",
+      "authorName": "しおん-Xion-",
+      "authorId": "usr_45d12a60-0040-46b9-b1c5-a91666f366e5",
+      "description": "和モダンの小さなお部屋。冷たいスイカを食べながら作業等にご活用してください。 ひざ掛け ⁄ フィギュアギミック ⁄ YamaPlayer ⁄ QVpen ⁄ 雨音 ⁄ V睡ギミック 2026․09․29友人達からの要望でベッドにトップミラーを追加しました。",
+      "capacity": "16",
+      "recommendedCapacity": "8",
+      "platform": [
+        "PC"
+      ],
+      "layoutType": "1R（リビング 約6.3畳（10.25㎡）／天井高 約2.60m・実測目安）",
+      "layoutCategory": "1R",
+      "moods": [
+        "和風",
+        "夜景"
+      ],
+      "facilities": [
+        "ベッド",
+        "ベランダ",
+        "テレビ",
+        "時計",
+        "洗濯機"
+      ],
+      "features": [
+        "ペン",
+        "動画プレイヤー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "環境音切替",
+        "Post Processing切替",
+        "睡眠モード"
+      ],
+      "visits": null,
+      "favorites": 2667,
+      "publicationDate": "2026-09-22",
+      "updatedDate": "2026-09-29",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_1bf1cfd5-ed91-4ae4-b076-5b783f78d7e4/2/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-12"
     },
     {
       "id": "740",
