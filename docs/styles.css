@@ -862,3 +862,10 @@ a.news-list__title:hover { color: var(--accent); text-decoration: underline; }
 .series__list li { margin: 4px 0; }
 .series__list li[aria-current="page"] { font-weight: 700; color: var(--ink); }
 .series__list a { color: var(--accent); }
+
+/* ---- コラム：物件ごとの例 ---- */
+.example-title { margin: 28px 0 12px; font-size: 17px; }
+.example { margin: 0 0 20px; padding: 16px 18px 6px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
+.example__name { margin: 0 0 4px !important; font-weight: 700; color: var(--ink) !important; }
+.example .article-figure { margin-top: 10px; }
+.example > p { font-size: 14.5px; }
