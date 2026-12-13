@@ -272,6 +272,56 @@
     "caption": ""
    }
   ],
+  "wrld_43392535-441c-4452-bf44-59aaaee1522a": [
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/35ff9d53f3e7.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "別室"
+   },
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/7d685b6bf0d3.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "トイレ"
+   },
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/65f169b67f28.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "浴室"
+   },
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/3ec1e3dd5d41.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ビデオカメラ"
+   },
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/82d1d8bdba46.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/bf701b6d2dde.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "アイランドキッチン"
+   },
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/2b41f3a0843f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/a5e014b3ffe3.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   }
+  ],
   "wrld_445a04d4-3aa4-4673-abeb-5879aa78d23a": [
    {
     "src": "shots/wrld_445a04d4-3aa4-4673-abeb-5879aa78d23a/765f523cfe14.webp",
@@ -314,6 +364,100 @@
     "w": 1280,
     "h": 720,
     "caption": "ブランケット"
+   }
+  ],
+  "wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8": [
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/6f743a6e1b76.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビングダイニング"
+   },
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/5a239540a78a.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "キッチン"
+   },
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/9d865971936d.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/d088fd9444e0.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "書斎"
+   },
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/fc947dd5b0cc.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "玄関"
+   },
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/857ee78456e9.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "トイレ・浴室"
+   },
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/ad5e975ca6eb.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8/5adf84abbb84.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "スイッチ類"
+   }
+  ],
+  "wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24": [
+   {
+    "src": "shots/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24/36fcb4be5593.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24/e6ca6a6101b7.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24/f685a276b6ef.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24/864811dafc55.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "テラス"
+   },
+   {
+    "src": "shots/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24/a67a8a4260bb.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "キッチン"
+   },
+   {
+    "src": "shots/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24/dc8f741b72d2.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "納戸"
+   },
+   {
+    "src": "shots/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24/aafa3dfa4730.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
    }
   ],
   "wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75": [
@@ -614,6 +758,38 @@
     "caption": ""
    }
   ],
+  "wrld_e9db55c1-728c-4921-9cb0-fb461546cb73": [
+   {
+    "src": "shots/wrld_e9db55c1-728c-4921-9cb0-fb461546cb73/c105f2fb7fd9.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "一階リビング"
+   },
+   {
+    "src": "shots/wrld_e9db55c1-728c-4921-9cb0-fb461546cb73/f75b68f78f0c.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_e9db55c1-728c-4921-9cb0-fb461546cb73/b6572d29be0a.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_e9db55c1-728c-4921-9cb0-fb461546cb73/dfd7241d4394.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ロフト下"
+   },
+   {
+    "src": "shots/wrld_e9db55c1-728c-4921-9cb0-fb461546cb73/061cc3eeeb8a.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "防音室(ロフト上)"
+   }
+  ],
   "wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58": [
    {
     "src": "shots/wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58/2621682602ad.webp",
@@ -629,6 +805,50 @@
    },
    {
     "src": "shots/wrld_eda7a7d6-a2dd-443b-9e8d-680176cc3e58/f75ff9a4a228.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   }
+  ],
+  "wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43": [
+   {
+    "src": "shots/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43/9e2b4ba4b809.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43/e1e612f89573.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43/47a8fcb517da.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43/fe351c2880ed.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "テレポートスイッチ"
+   },
+   {
+    "src": "shots/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43/e780c2d342e1.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "外"
+   },
+   {
+    "src": "shots/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43/d79c65f78cc0.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "外ベッド"
+   },
+   {
+    "src": "shots/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43/f7b1e67a6c89.webp",
     "w": 1280,
     "h": 720,
     "caption": ""
