@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T00:33:49+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-13T04:25:24+00:00",
+  "count": 22,
   "listings": [
     {
       "id": "5",
@@ -112,6 +112,66 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": "2026-12-12"
+    },
+    {
+      "id": "37",
+      "worldUrl": "https://vrchat.com/home/world/wrld_5eaf7d34-cec3-4b8f-85d1-e856174fd7f8",
+      "name": "ミリほーむ",
+      "authorName": "ミリーニャ",
+      "authorId": "usr_00675980-46db-4014-83a4-09251314a196",
+      "description": "日差しの差し込む緑のお家 狭めで睡眠やお手軽に遊べるゲーム チルなどギミック多めの充実したお部屋だよǃ 窓の横のボタンで各種切り替えできるよǃQuestiOS対応してるけど一部のギミックが無かったりマテリアルが正常に描写しないかもǃゲームギミックたまに同期ズレして遊べない事もあるかもǃ",
+      "capacity": "32",
+      "recommendedCapacity": "16",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "2LDK（リビングダイニング 約9.8畳（16.0㎡）／キッチン 約4.6畳（7.6㎡）／寝室 約6.6畳（10.8㎡）／書斎 約3.8畳（6.25㎡）／天井高 約4.80m・実測目安）",
+      "layoutCategory": "2LDK",
+      "moods": [
+        "ナチュラル"
+      ],
+      "facilities": [
+        "ソファ",
+        "キッチン",
+        "ベッド",
+        "時計",
+        "カレンダー",
+        "デスク",
+        "浴室",
+        "トイレ",
+        "洗濯機",
+        "テレビ"
+      ],
+      "features": [
+        "BOOTH商品紹介パネル",
+        "Join Log",
+        "AudioLink",
+        "ペン",
+        "動画プレイヤー",
+        "イベントカレンダー",
+        "ベッドコライダー",
+        "どこでもアニメーションシステム"
+      ],
+      "gimmicks": [
+        "照明ON/OFF",
+        "レトロゲーム",
+        "天候切替",
+        "ミラー切替",
+        "Post Processing切替",
+        "睡眠モード",
+        "アラーム"
+      ],
+      "visits": null,
+      "favorites": 10895,
+      "publicationDate": "2025-07-11",
+      "updatedDate": "2026-08-28",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_21122523-ed57-4635-87a2-4ecf186774ae/9/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-13"
     },
     {
       "id": "65",
@@ -491,6 +551,117 @@
       "listedAt": ""
     },
     {
+      "id": "243",
+      "worldUrl": "https://vrchat.com/home/world/wrld_e9db55c1-728c-4921-9cb0-fb461546cb73",
+      "name": "Retreat of Haze カスミノカクレガ",
+      "authorName": "GinGira",
+      "authorId": "usr_0c0c3a20-75e7-443c-a919-ce69e3cc3424",
+      "description": "放置の際やV睡・ホームワールドにどうぞ。2階が防音室になっています。｜For AFK‚ sleep‚ home‚ and anything else you like․ 2F is a soundproof area․｜Boothでアセットを販売中です。｜ Assets is available on BOOTH․｜ QvPen⁄ RBS SleepKit 2⁄ YamaPlayer",
+      "capacity": "50",
+      "recommendedCapacity": "25",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1R+ロフト（リビング 約9.3畳（15.12㎡）／ロフト 約5.0畳（8.21㎡）／天井高 約6.25m・実測目安）",
+      "layoutCategory": "1R+ロフト",
+      "moods": [
+        "モダン",
+        "マンション",
+        "都会の高層階"
+      ],
+      "facilities": [
+        "ソファ",
+        "ベッド",
+        "本棚",
+        "ミラー",
+        "ロフト",
+        "テレビ",
+        "時計"
+      ],
+      "features": [
+        "ペン",
+        "Join Log",
+        "スクリーン操作パネル",
+        "動画プレイヤー",
+        "ベッドコライダー"
+      ],
+      "gimmicks": [
+        "防音室",
+        "アラーム",
+        "ミラー切替",
+        "カーテン切替"
+      ],
+      "visits": null,
+      "favorites": 11521,
+      "publicationDate": "2026-01-29",
+      "updatedDate": "2026-10-03",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_939525cc-2398-4c37-8cec-3f91a947409c/10/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-13"
+    },
+    {
+      "id": "244",
+      "worldUrl": "https://vrchat.com/home/world/wrld_5f3ffd49-8ac4-4802-ac8e-7dc7163d1f24",
+      "name": "BarRoom",
+      "authorName": "鬼くらげ【きくらげ】",
+      "authorId": "usr_291f310d-aad3-4590-87ae-9ea49afa30d3",
+      "description": "お家でBarを楽しめるQuest対応ワールドです。寝室は中にいる人の声が外に聞こえなくなっています。VRCLightVolumesに対応させました。This is a Quest compatible world where you can enjoy a bar at home․ The voices of people inside the bedroom cannot be heard outside․",
+      "capacity": "48",
+      "recommendedCapacity": "24",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1SLDK（リビング 約27.9畳（45.24㎡）／ダイニングキッチン 約9.3畳（15.2㎡）／寝室 約4.6畳（7.56㎡）／納戸 約1.1畳（1.92㎡）／テラス 約14.6畳（23.68㎡）／天井高 約2.60m・実測目安）",
+      "layoutCategory": "1SLDK",
+      "moods": [
+        "モダン",
+        "バーラウンジ"
+      ],
+      "facilities": [
+        "ソファ",
+        "テレビ",
+        "ベッド",
+        "本棚",
+        "時計",
+        "ミラー",
+        "ボードゲーム",
+        "バーカウンター",
+        "テラス",
+        "自動販売機",
+        "麻雀卓"
+      ],
+      "features": [
+        "Join Log",
+        "イベントカレンダー",
+        "動画プレイヤー",
+        "ペン",
+        "ベッドコライダー",
+        "ImagePad",
+        "家具コライダー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム",
+        "天気予報表示",
+        "睡眠モード",
+        "飲食物を持てる"
+      ],
+      "visits": null,
+      "favorites": 11239,
+      "publicationDate": "2024-08-29",
+      "updatedDate": "2026-09-14",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_3e568501-6142-4e6f-a3fb-f70bce726011/5/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-13"
+    },
+    {
       "id": "384",
       "worldUrl": "https://vrchat.com/home/world/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64",
       "name": "美味しいごはんをみんなで食べたい！",
@@ -737,6 +908,64 @@
       "listedAt": ""
     },
     {
+      "id": "1228",
+      "worldUrl": "https://vrchat.com/home/world/wrld_43392535-441c-4452-bf44-59aaaee1522a",
+      "name": "音信不通になったお砂糖から突然届いたビデオレター",
+      "authorName": "なごなご",
+      "authorId": "usr_b91afdad-1b9e-4beb-a797-a429b4eeb916",
+      "description": "これはロールプレイ用のジョークワールドです。 ワールドにはホテルの一室と、一人暮らしの部屋があるだけ。 連絡が取れなくなったお砂糖から突然届いた一通のビデオレター そこには貴方の信じられない物が映っているかもしれない・・・。 センシティブな物は置いてませんが、脳が破壊されるかもしれません This is a joke world intended for roleplay․ The world consists of nothing but a single hotel room and a solo apartment․ A sudden video message arrives from your VR partner （Osatou） who had cut off all contact․ It might show something you simply cannot believe․․․ There is no explicit content here‚ but it might just destroy your mind․",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "2LDK（リビング 約15.2畳（24.73㎡）／ダイニングキッチン 約16.4畳（26.67㎡）／寝室 約7.0畳（11.38㎡）／別室 約12.2畳（19.84㎡）／テラス 約7.2畳（11.81㎡）／天井高 約2.70m・実測目安）",
+      "layoutCategory": "2LDK",
+      "moods": [
+        "ホテル",
+        "モダン"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "キッチン",
+        "浴室",
+        "トイレ",
+        "洗面所",
+        "テレビ",
+        "ミラー",
+        "時計",
+        "冷蔵庫",
+        "アイランドキッチン"
+      ],
+      "features": [
+        "ベッドコライダー",
+        "Join Log",
+        "どこでもアニメーションシステム",
+        "ビデオカメラ映像表示",
+        "動画プレイヤー",
+        "ペン"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム",
+        "ドア施錠",
+        "睡眠モード",
+        "BGM切替",
+        "Post Processing切替"
+      ],
+      "visits": null,
+      "favorites": 11082,
+      "publicationDate": "2025-01-13",
+      "updatedDate": "2026-08-03",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_282062f9-9160-49c4-b1e6-ef7362078417/4/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-13"
+    },
+    {
       "id": "1685",
       "worldUrl": "https://vrchat.com/home/world/wrld_ca279a32-b7b8-400a-bd7f-2852cb7747c2",
       "name": "Takamiya's SafeRoom ~for Two~",
@@ -842,6 +1071,54 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": ""
+    },
+    {
+      "id": "2317",
+      "worldUrl": "https://vrchat.com/home/world/wrld_edf7c39c-45af-4740-bcaf-9038c2ce7b43",
+      "name": "夜花の残滓 - Flower Veil",
+      "authorName": "Nyardayo",
+      "authorId": "usr_cdbbf21c-b0b6-4a8c-affc-4966a9573aa2",
+      "description": "【Thank you 340000Visits！】天蓋の中で穏やかな夢を。 ｜QVPen ⁄ ミラー ⁄ YamaPlayer ⁄ Bedgimmick ⁄ TIMQM ⁄ RejoinToBed ⁄ Flipcamera ⁄ 添い寝防止コライダー⁄入口左˸UIOffSwitch ⁄ プレイヤー横˸GoOutsideSwitch⁄Teleport to BedSwitch",
+      "capacity": "30",
+      "recommendedCapacity": "15",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1R",
+      "layoutCategory": "1R",
+      "moods": [
+        "ファンタジー",
+        "星空"
+      ],
+      "facilities": [
+        "ベッド",
+        "時計",
+        "ミラー"
+      ],
+      "features": [
+        "ベッドコライダー",
+        "ペン",
+        "Join Log",
+        "動画プレイヤー"
+      ],
+      "gimmicks": [
+        "アラーム",
+        "ミラー切替",
+        "睡眠モード",
+        "テレポート",
+        "ベッドバリア切替"
+      ],
+      "visits": null,
+      "favorites": 6310,
+      "publicationDate": "2026-05-24",
+      "updatedDate": "2026-11-04",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_b48b9ac1-a157-41c9-a5ea-959a83095891/3/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-13"
     },
     {
       "id": "2361",
