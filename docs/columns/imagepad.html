@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>設備の取扱説明書 第3回「ImagePad」 | 住まいのコラム | VRCルーム探訪</title>
+<meta name="description" content="VRChatのワールドで画像を表示できる「ImagePad」の使い方。URLの入れ方、表示できる画像の条件、設定「Allow Untrusted URLs」の意味と注意点を、不動産サイトの設備取扱説明書風にご紹介します。">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar__inner">
+    <span>VR不動産ポータル</span>
+    <span class="topbar__sep" aria-hidden="true">｜</span>
+    <span>掲載物件はすべて<b>家賃0円</b>・<b>仲介手数料0円</b></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="../index.html">
+      <img class="site-brand__mark" src="../img/logo-mark.webp" alt="" width="200" height="141">
+      <span class="site-brand__text">
+        <span class="site-title">VRCルーム探訪</span>
+        <span class="site-tagline">VRChatの「お部屋」系ワールド 物件検索サイト</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="サイト内メニュー">
+      <a href="../index.html#search">物件をさがす</a>
+      <a href="../index.html#flow">内見の流れ</a>
+      <a href="../index.html#faq">よくある質問</a>
+      <a href="../index.html#about">当サイトについて</a>
+      <a href="index.html" aria-current="page">住まいのコラム</a>
+      <a href="../company.html">会社案内</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="article-page">
+  <nav class="breadcrumb" aria-label="現在地">
+    <ol>
+      <li><a href="../index.html">トップ</a></li>
+      <li><a href="index.html">住まいのコラム</a></li>
+      <li aria-current="page">設備の取扱説明書 第3回「ImagePad」</li>
+    </ol>
+  </nav>
+
+  <article class="article">
+    <header class="article__header">
+      <p class="article__category">設備の取扱説明書 第3回</p>
+      <h1 class="article__title">お気に入りの画像を飾れる<br>「ImagePad」の取扱説明書</h1>
+      <p class="article__meta"><time datetime="2026-12-14">2026年12月14日</time>　文：ブイチャ不動産 編集部</p>
+      <p class="article__lead">お部屋に置かれたタブレットのような画面に、インターネット上の画像を表示できる設備が「ImagePad」です。撮った写真をみんなで見たり、お気に入りのイラストを飾ったり。今回は、使い方と、画像が表示されないときに確かめたい設定をご紹介します。</p>
+    </header>
+
+    <nav class="toc" aria-label="目次">
+      <p class="toc__title">目次</p>
+      <ol>
+        <li><a href="#what">ImagePadとは</a></li>
+        <li><a href="#howto">使い方</a></li>
+        <li><a href="#rule">表示できる画像の条件</a></li>
+        <li><a href="#setting">設定「Allow Untrusted URLs」</a></li>
+        <li><a href="#qa">よくあるご質問</a></li>
+      </ol>
+    </nav>
+
+    <section class="article__section" id="what">
+      <h2>ImagePadとは</h2>
+      <p>画像のURLを入力すると、その画像を画面に表示できるビューアーです。VRChatの画像読み込みの仕組み（VRC Image Downloader）を使っています。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/imagepad/02-home.webp" alt="ImagePadの起動画面。VRC Image Downloader compatible image viewer と表示されている" decoding="async">
+        <figcaption>ImagePadの画面</figcaption>
+      </figure>
+    </section>
+
+    <section class="article__section" id="howto">
+      <h2>使い方</h2>
+      <ol class="steps">
+        <li>
+          <h3>画面に触れて、URLの入力欄を出す</h3>
+          <p>画面に触れる（デスクトップでは画面中央の点を合わせて左クリック）と、上にURLの入力欄と説明が出ます。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/imagepad/03-url-panel.webp" alt="URLの入力欄と、読み込める画像の説明が表示された画面" decoding="async">
+        <figcaption>上の「Enter URL...」の欄に画像のURLを入れます</figcaption>
+      </figure>
+        </li>
+        <li>
+          <h3>URLを入れて送信する</h3>
+          <p>入力欄を押すと、URLを入れるウィンドウが開きます。コピーしておいたURLは、左のボタンから貼り付けられます。入力したら、右の矢印で送信します。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/imagepad/04-enter-url.webp" alt="Enter URL のウィンドウ。左に貼り付けボタン、右に送信の矢印がある" decoding="async">
+        <figcaption>URLを入れるウィンドウ</figcaption>
+      </figure>
+        </li>
+        <li>
+          <h3>画像が表示される</h3>
+          <p>読み込みが終わると、画面に画像が表示されます。表示した画像は、同じ部屋にいるほかの人にも見えています。縦長の画像を見るときは、タブレットを手に持って縦に傾けると、画面も縦向きに切り替わります。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/imagepad/05-landscape.webp" alt="ImagePadに写真が表示されているところ（横向き）" decoding="async">
+        <figcaption>横向きで表示したところ</figcaption>
+      </figure>
+      <figure class="article-figure" data-optional>
+        <img src="img/imagepad/06-portrait.webp" alt="ImagePadを縦向きにして写真を表示しているところ" decoding="async">
+        <figcaption>タブレットを縦に傾けると、縦向きの表示に切り替わります</figcaption>
+      </figure>
+        </li>
+      </ol>
+    </section>
+
+    <section class="article__section" id="rule">
+      <h2>表示できる画像の条件</h2>
+      <dl class="checklist">
+        <div>
+          <dt>置き場所</dt>
+          <dd>VRChatが信頼済みとしているサイトの画像は、設定なしで表示できます。Imgur（i.imgur.com）、X（pbs.twimg.com）、GitHub Pages（○○.github.io）、Dropbox、ImgBB、Postimagesなどです。この記事の写真で表示している画像も、当サイトを置いているGitHub Pagesの画像です。それ以外のサイトの画像は、見る人それぞれが「Allow Untrusted URLs」をオンにしていないと表示されません。</dd>
+        </div>
+        <div>
+          <dt>大きさ</dt>
+          <dd>縦横とも2048ピクセルまでです。それより大きい画像はエラーになります。</dd>
+        </div>
+        <div>
+          <dt>URLの形</dt>
+          <dd>画像ファイルそのものを指すURLが必要です。SNSの投稿ページのURLや、別のページへ転送されるURLでは表示できません。</dd>
+        </div>
+        <div>
+          <dt>読み込みの間隔</dt>
+          <dd>画像の読み込みはワールド全体で5秒に1枚までです。続けて何枚も入れると、順番待ちになります。</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="article__section" id="setting">
+      <h2>設定「Allow Untrusted URLs」</h2>
+      <p>信頼済みでないサイトの画像を見るための設定です。設定（Settings）の「Comfort &amp; Safety」にあるスイッチで切り替えます。設定画面の検索欄に「Untrusted」と入れても見つかります。</p>
+      <figure class="article-figure" data-optional>
+        <img src="img/imagepad/01-untrusted-urls.webp" alt="SettingsのComfort &amp; SafetyにあるAllow Untrusted URLsのスイッチ" decoding="async">
+        <figcaption>「Comfort &amp; Safety」の「Allow Untrusted URLs」</figcaption>
+      </figure>
+      <div class="note">
+        <p class="note__title">オンにする前に</p>
+        <p>オンにすると、ワールドで使われる画像や動画のために、信頼済みでないサイトにも接続するようになります。接続先のサイトには、ふつうのWebサイトを見るときと同じく、あなたのIPアドレスなどの通信の情報が伝わります。気になる場合は、オフのまま信頼済みのサイトの画像だけを使うか、必要なときだけオンにしましょう。</p>
+      </div>
+    </section>
+
+    <section class="article__section" id="qa">
+      <h2>よくあるご質問</h2>
+      <div class="faq">
+        <details>
+          <summary>画像が表示されません</summary>
+          <p>画像の置き場所が信頼済みのサイトか、画像が2048ピクセルを超えていないか、画像ファイルを直接指すURLかを確かめてください。信頼済みでないサイトの画像なら、「Allow Untrusted URLs」がオンになっている必要があります。</p>
+        </details>
+        <details>
+          <summary>自分には見えるのに、ほかの人には見えないことがあります</summary>
+          <p>「Allow Untrusted URLs」は人それぞれの設定です。信頼済みでないサイトの画像は、この設定がオフの人には表示されません。みんなで見たい画像は、信頼済みのサイトに置くのが確実です。</p>
+        </details>
+        <details>
+          <summary>どんな画像を表示してもいいですか？</summary>
+          <p>表示した画像は、部屋にいるほかの人にも見えます。人に見せて問題のない画像だけを使い、他人の写真やイラストを表示するときは、権利や本人の気持ちにも気を配りましょう。</p>
+        </details>
+      </div>
+    </section>
+
+    <aside class="article__cta">
+      <p>お気に入りの画像を飾れるお部屋を探してみましょう。</p>
+      <a class="hero__cta" href="../index.html?feature=ImagePad#search">ImagePadのある物件をさがす</a>
+    </aside>
+
+    <nav class="series" aria-label="シリーズ「設備の取扱説明書」">
+      <p class="series__title">シリーズ「設備の取扱説明書」</p>
+      <ol class="series__list">
+        <li><a href="pen.html">第1回 ペン</a></li>
+        <li><a href="bedroom.html">第2回 寝室の設備</a></li>
+        <li aria-current="page">第3回 ImagePad（この記事）</li>
+      </ol>
+    </nav>
+
+    <p class="article__note">※2026年12月時点の情報です。画面や操作は、物件（ワールド）やImagePadのバージョンによって異なることがあります。写真はメゾン荘 201号室の imagePad Ver 1.04（CREATED BY BIRONIST）で撮影しました。<br>参考：<a href="https://creators.vrchat.com/worlds/udon/image-loading/" target="_blank" rel="noopener noreferrer">VRChat Creators「Image Loading」</a>、<a href="https://creators.vrchat.com/worlds/udon/external-urls" target="_blank" rel="noopener noreferrer">VRChat Creators「External URLs」</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="company">
+      <img class="company__logo" src="../img/logo-white.webp" alt="ブイチャ不動産 VRC REAL ESTATE" width="300" height="217">
+      <h2 class="company__title">会社概要</h2>
+      <dl class="company__table">
+        <div><dt>商号</dt><dd>ブイチャ不動産</dd></div>
+        <div><dt>所在地</dt><dd>インターネットのどこか</dd></div>
+        <div><dt>定休日</dt><dd>なし</dd></div>
+        <div><dt>取扱物件</dt><dd>VRChatのルームワールド</dd></div>
+        <div><dt>仲介手数料</dt><dd>0円</dd></div>
+        <div><dt>お問い合わせ</dt><dd><a href="https://x.com/PhilonSalonica" target="_blank" rel="noopener noreferrer">X @PhilonSalonica</a></dd></div>
+        <div><dt>宅建業免許</dt><dd>なし</dd></div>
+      </dl>
+      <p class="company__more"><a href="../company.html">会社案内・コーポレートメッセージ →</a></p>
+    </div>
+    <div class="site-footer__notes">
+      <p>当サイトは不動産情報サイトのパロディです。実在の不動産物件・不動産事業者とは一切関係ありません。掲載物件はすべてVRChat内のワールドで、実際に住むことはできません。</p>
+      <p>掲載情報はVRChatのデータと運営者の現地調査に基づきます。各ワールドの詳細・訪問はVRChat内から行ってください。</p>
+      <p class="site-footer__copy">© ブイチャ不動産 ／ VRCルーム探訪</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../columns.js"></script>
+</body>
+</html>
