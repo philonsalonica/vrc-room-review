@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T00:30:56+00:00",
-  "count": 22,
+  "generatedAt": "2026-12-14T10:37:41+00:00",
+  "count": 27,
   "listings": [
     {
       "id": "5",
@@ -662,6 +662,159 @@
       "listedAt": "2026-12-13"
     },
     {
+      "id": "250",
+      "worldUrl": "https://vrchat.com/home/world/wrld_75c71efb-dba3-4fc0-b21f-952505188118",
+      "name": "Dwelling of Rain アメノスミカ",
+      "authorName": "GinGira",
+      "authorId": "usr_0c0c3a20-75e7-443c-a919-ce69e3cc3424",
+      "description": "放置の際やV睡・ホームワールドにどうぞ。｜For AFK‚ sleep‚ home‚ and anything else you like․｜Boothにて販売中の「HiddenLoftRoom」がもとになっています。｜ This world is based on ＂HiddenLoftRoom‚＂ which is available on BOOTH․ ｜ QvPen⁄ RBS SleepKit 2⁄ YamaPlayer ｜ CraftSmallWorld参加作品 ｜",
+      "capacity": "20",
+      "recommendedCapacity": "10",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1LDK+ロフト（居室 約13.6畳（22.09㎡）／天井高 約3.45m・実測目安）",
+      "layoutCategory": "1LDK+ロフト",
+      "moods": [
+        "雨",
+        "モダン",
+        "夜景"
+      ],
+      "facilities": [
+        "ベッド",
+        "キッチン",
+        "洗濯機",
+        "デスク",
+        "ロフト",
+        "ミラー",
+        "時計",
+        "冷蔵庫"
+      ],
+      "features": [
+        "Join Log",
+        "ベッドコライダー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム",
+        "睡眠モード",
+        "Post Processing切替",
+        "環境音切替"
+      ],
+      "visits": null,
+      "favorites": 10816,
+      "publicationDate": "2025-11-08",
+      "updatedDate": "2026-08-24",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9eea88e2-8c28-4e67-9f03-22b600852370/7/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-14"
+    },
+    {
+      "id": "257",
+      "worldUrl": "https://vrchat.com/home/world/wrld_fa8093be-0f42-4068-badc-cc6f954331d7",
+      "name": "はこホーム ［CozyHOUSE（Quest）］［LUWORLD］",
+      "authorName": "こねこのるぅ_ライブレポーター",
+      "authorId": "usr_7154f1fe-c440-4974-b8e3-dd098ea6dfc8",
+      "description": "［Quest対応・V睡ワールド］音や光、動線やペンの色まで 「ストレスのない家」 を追求したチルいワールド。［Recommended for sleeping․］ ｜天候システム｜音声減衰システム｜ナイトモード｜V睡アラーム｜RejoinToBed｜＊設置物以外はunityのcubeで作られています＊",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1R+ウッドデッキ（リビング 約43.9畳（71.19㎡）／天井高 約3.75m・実測目安）",
+      "layoutCategory": "1R+ウッドデッキ",
+      "moods": [
+        "夜景",
+        "海辺",
+        "モダン"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "テレビ",
+        "時計",
+        "ミラー",
+        "自動販売機"
+      ],
+      "features": [
+        "ImagePad",
+        "ペン",
+        "ベッドコライダー",
+        "Join Log"
+      ],
+      "gimmicks": [
+        "天候切替",
+        "ミラー切替",
+        "アラーム",
+        "睡眠モード",
+        "天気予報表示",
+        "軽量化モード",
+        "防音室"
+      ],
+      "visits": null,
+      "favorites": 10263,
+      "publicationDate": "2024-03-13",
+      "updatedDate": "2026-09-13",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_4963b055-546a-4d96-8845-e9d6849debd0/8/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-14"
+    },
+    {
+      "id": "265",
+      "worldUrl": "https://vrchat.com/home/world/wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6",
+      "name": "PixelWorld",
+      "authorName": "淵華-huchika-",
+      "authorId": "usr_d0300f82-5b89-49a7-981c-4fae97fba631",
+      "description": "A quiet‚ relaxing world where you can unwind at your own pace․ It features an idle game you can enjoy while watching videos‚ along with a small story left behind in this room․ ⁄ 静かな部屋でのんびり過ごせるチルWorldです。 動画を楽しみながら遊べる放置ゲームと、この部屋に残された小さな物語があります。",
+      "capacity": "36",
+      "recommendedCapacity": "18",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1R（居室 約17.6畳（28.6㎡）・実測目安）",
+      "layoutCategory": "1R",
+      "moods": [
+        "モノトーン",
+        "星空"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "デスク",
+        "本棚",
+        "ミラー",
+        "時計"
+      ],
+      "features": [
+        "ベッドコライダー",
+        "PixelWorld育成ゲーム",
+        "ペットカード"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "睡眠モード",
+        "アラーム",
+        "天気予報表示"
+      ],
+      "visits": null,
+      "favorites": 9598,
+      "publicationDate": "2026-08-05",
+      "updatedDate": "2026-09-30",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_40b77e14-4217-4b8d-8e17-8a0ec64e9ced/6/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-14"
+    },
+    {
       "id": "384",
       "worldUrl": "https://vrchat.com/home/world/wrld_306830dc-afb6-457e-9b0d-b85445ec6f64",
       "name": "美味しいごはんをみんなで食べたい！",
@@ -1164,6 +1317,127 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": ""
+    },
+    {
+      "id": "2527",
+      "worldUrl": "https://vrchat.com/home/world/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45",
+      "name": "Time for Green",
+      "authorName": "tp․jp",
+      "authorId": "usr_7c8bb357-2dbf-44b8-a8f6-747ee1b7efae",
+      "description": "月夜の森の中のアパートの一室です。基本的な機能のほかにベッドルームやバスルームがあり、V睡システムを備えています。誕生日モードも備えていますので、フレンドのお祝いをする事ができます。緑色の空間でお楽しみください。This is a room in an apartment located in a moonlit forest․ In addition to basic amenities‚ it has a bedroom and a bathroom‚ equipped with the V-sleep system․ It also comes with a birthday mode‚ so you can celebrate your friend's special day․ Enjoy the green spaceǃ",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1LDK+ロフト（リビングダイニング 約16.6畳（26.98㎡）／寝室 約6.7畳（10.88㎡）／天井高 約4.25m・実測目安）",
+      "layoutCategory": "1LDK+ロフト",
+      "moods": [
+        "ナチュラル",
+        "森"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "本棚",
+        "ダイニング",
+        "キッチン",
+        "トイレ",
+        "洗面所",
+        "冷蔵庫",
+        "時計",
+        "ロフト",
+        "ミラー",
+        "洗濯機",
+        "クローゼット"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "Join Log",
+        "ベッドコライダー"
+      ],
+      "gimmicks": [
+        "睡眠モード",
+        "プランクタイマー",
+        "照明ON/OFF",
+        "誕生日モード",
+        "ミラー切替"
+      ],
+      "visits": 360826,
+      "favorites": 5935,
+      "publicationDate": "2023-08-07",
+      "updatedDate": "2026-12-12",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9b3610b9-785d-443a-987c-af746c980a95/2/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-14"
+    },
+    {
+      "id": "2569",
+      "worldUrl": "https://vrchat.com/home/world/wrld_9c703738-b963-4558-a23c-182f538a7e50",
+      "name": "RØDREVEN _ Scandinavian Island Home",
+      "authorName": "",
+      "authorId": "",
+      "description": "",
+      "capacity": "",
+      "recommendedCapacity": "",
+      "platform": [],
+      "layoutType": "2LDK（リビングダイニング 約38.5畳（62.4㎡）／一階寝室 約20.8畳（33.75㎡）／二階リビング 約13.6畳（22.05㎡）／エントランス 約14.8畳（24.12㎡）／天井高 約6.50m・実測目安）",
+      "layoutCategory": "2LDK",
+      "moods": [
+        "海辺",
+        "ナチュラル",
+        "北欧"
+      ],
+      "facilities": [
+        "ソファ",
+        "ダイニング",
+        "テレビ",
+        "暖炉",
+        "ベッド",
+        "浴室",
+        "トイレ",
+        "洗面所",
+        "ミラー",
+        "時計",
+        "ロフト",
+        "ボードゲーム",
+        "ビリヤード",
+        "アイランドキッチン"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
+        "ベッドコライダー",
+        "家具コライダー",
+        "ワールド設定パネル",
+        "ポータブルキーボード"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム",
+        "睡眠モード",
+        "天候切替",
+        "環境音切替",
+        "Post Processing切替",
+        "流星群",
+        "ホタル",
+        "霧の切替",
+        "木の表示切替",
+        "ベッドカバー切替",
+        "飲食物を持てる"
+      ],
+      "visits": null,
+      "favorites": null,
+      "publicationDate": "",
+      "updatedDate": "",
+      "thumbnailUrl": "",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-14"
     }
   ]
 }
