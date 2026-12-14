@@ -138,6 +138,44 @@
     "caption": "浴室"
    }
   ],
+  "wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6": [
+   {
+    "src": "shots/wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6/cefbd83d5408.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6/f7bfd182aec1.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6/e9a900f1835a.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ミラーとミニゲーム"
+   },
+   {
+    "src": "shots/wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6/8d170689d89c.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6/e1b66703e311.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_0d8e96f5-7aa1-443d-a414-9a153b87c1d6/63a3e3e57c3d.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ビデオプレイヤー"
+   }
+  ],
   "wrld_1e0e3667-af03-4ce2-9399-30014a109c48": [
    {
     "src": "shots/wrld_1e0e3667-af03-4ce2-9399-30014a109c48/6c8a7b368850.webp",
@@ -460,6 +498,44 @@
     "caption": ""
    }
   ],
+  "wrld_75c71efb-dba3-4fc0-b21f-952505188118": [
+   {
+    "src": "shots/wrld_75c71efb-dba3-4fc0-b21f-952505188118/e0e88655bff2.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "居室"
+   },
+   {
+    "src": "shots/wrld_75c71efb-dba3-4fc0-b21f-952505188118/2f180d9cbd31.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_75c71efb-dba3-4fc0-b21f-952505188118/350c271e666f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "キッチン"
+   },
+   {
+    "src": "shots/wrld_75c71efb-dba3-4fc0-b21f-952505188118/7dd2f10434b8.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ロフト上"
+   },
+   {
+    "src": "shots/wrld_75c71efb-dba3-4fc0-b21f-952505188118/7959dc863fe1.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ロフト下"
+   },
+   {
+    "src": "shots/wrld_75c71efb-dba3-4fc0-b21f-952505188118/1b14df09b054.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "雨音切替(ペットボトル)"
+   }
+  ],
   "wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75": [
    {
     "src": "shots/wrld_8d69aaa1-dad6-48d8-b75f-317bf0c7ce75/6e2af1b1e53a.webp",
@@ -472,6 +548,56 @@
     "w": 1280,
     "h": 720,
     "caption": "寝室"
+   }
+  ],
+  "wrld_9c703738-b963-4558-a23c-182f538a7e50": [
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/5394de62e46e.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビングダイニング"
+   },
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/e785a7c76be9.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "一階寝室"
+   },
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/bbadffe49f9a.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "浴室"
+   },
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/7f1420ea0035.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "エントランス"
+   },
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/2a3c240776a3.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "二階リビング"
+   },
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/629251f02f39.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "外観"
+   },
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/383e50d5f124.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "トグルメニュー"
+   },
+   {
+    "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/8627171f7bab.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ベッドメニュー"
    }
   ],
   "wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653": [
@@ -758,6 +884,56 @@
     "caption": ""
    }
   ],
+  "wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45": [
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/6bd6044b86df.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ダイニング"
+   },
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/5f177f0ada12.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/e8e14cf835b7.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "洗面所"
+   },
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/c9411197fb50.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "トイレ・浴室"
+   },
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/f0d0744113ff.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "キッチン"
+   },
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/d5a628582133.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ベッドのメニュー"
+   },
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/a5401f3664ad.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ロフト上"
+   },
+   {
+    "src": "shots/wrld_ddbe108f-0c70-43e7-8a13-bd5cb0f60c45/e8effd46c875.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "誕生日モード"
+   }
+  ],
   "wrld_e9db55c1-728c-4921-9cb0-fb461546cb73": [
    {
     "src": "shots/wrld_e9db55c1-728c-4921-9cb0-fb461546cb73/c105f2fb7fd9.webp",
@@ -852,6 +1028,50 @@
     "w": 1280,
     "h": 720,
     "caption": ""
+   }
+  ],
+  "wrld_fa8093be-0f42-4068-badc-cc6f954331d7": [
+   {
+    "src": "shots/wrld_fa8093be-0f42-4068-badc-cc6f954331d7/0ce441b4bd58.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_fa8093be-0f42-4068-badc-cc6f954331d7/56bab210d5e5.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_fa8093be-0f42-4068-badc-cc6f954331d7/1c0f098cb859.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_fa8093be-0f42-4068-badc-cc6f954331d7/028f7e8a2ad8.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "玄関(ドアノブから外へ)"
+   },
+   {
+    "src": "shots/wrld_fa8093be-0f42-4068-badc-cc6f954331d7/91e7daec7447.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_fa8093be-0f42-4068-badc-cc6f954331d7/d1f471727684.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "外観"
+   },
+   {
+    "src": "shots/wrld_fa8093be-0f42-4068-badc-cc6f954331d7/4efcce4f2ad5.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ウッドデッキ"
    }
   ]
  }
