@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:48:20+00:00",
-  "count": 27,
+  "generatedAt": "2026-12-15T11:30:29+00:00",
+  "count": 31,
   "listings": [
     {
       "id": "5",
@@ -507,6 +507,57 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": "2026-12-12"
+    },
+    {
+      "id": "156",
+      "worldUrl": "https://vrchat.com/home/world/wrld_ae9b6b5e-0f91-4aba-a60b-3d29589af790",
+      "name": "はこホテル ［CozyHOTEL（Quest）］［LUWORLD］",
+      "authorName": "こねこのるぅ_ライブレポーター",
+      "authorId": "usr_7154f1fe-c440-4974-b8e3-dd098ea6dfc8",
+      "description": "［Quest対応・V睡ワールド］ ふっくらベッドと、自販機フードと、エモい屋上。［Recommended for sleeping․］ ｜ベッドコライダー｜音声減衰システム｜ナイトモード｜QVペン｜全面ミラー｜ハンドメニュー｜imagePad｜iwasync3｜＊設置物以外はunityのcubeで作られています＊",
+      "capacity": "40",
+      "recommendedCapacity": "20",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1K（寝室 約5.5畳（9.0㎡）／キッチン 約4.4畳（7.2㎡）／天井高 約2.90m・実測目安）",
+      "layoutCategory": "1K",
+      "moods": [
+        "ホテル",
+        "夜景"
+      ],
+      "facilities": [
+        "ベッド",
+        "暖炉",
+        "洗濯機",
+        "時計",
+        "自販機",
+        "屋上",
+        "コインランドリー"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
+        "Join Log",
+        "ベッドコライダー",
+        "ImagePad"
+      ],
+      "gimmicks": [
+        "アラーム",
+        "ミラー切替",
+        "照明ON/OFF",
+        "睡眠モード"
+      ],
+      "visits": null,
+      "favorites": 8654,
+      "publicationDate": "2023-03-19",
+      "updatedDate": "2026-06-25",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_b2ebf5d4-7d07-445f-8394-ef2704563f6c/8/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-15"
     },
     {
       "id": "181",
@@ -1117,6 +1168,160 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": "2026-12-13"
+    },
+    {
+      "id": "1408",
+      "worldUrl": "https://vrchat.com/home/world/wrld_8404dc1a-a273-42f5-b998-25785ee1edee",
+      "name": "宇宙の寝床 - The Bedroom of the Universe",
+      "authorName": "Ameuma773",
+      "authorId": "usr_74bea4af-ff15-4f1b-9d60-50d8eb8cd789",
+      "description": "母なる地球を眺めて雑談とV睡を。地球と太陽を自由に操作できるギミックもあります。Gaze at Mother Earth while chatting and sleeping․ There's also a gimmick that lets you freely manipulate the Earth and Sun․ 2026⁄10⁄14 お気に入り数10‚000達成！ありがとうございます！",
+      "capacity": "64",
+      "recommendedCapacity": "32",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1LDK（リビング 約12.2畳（19.84㎡）／寝室 約3.4畳（5.62㎡）／天井高 約2.80m・実測目安）",
+      "layoutCategory": "1LDK",
+      "moods": [
+        "宇宙"
+      ],
+      "facilities": [
+        "ベッド",
+        "時計",
+        "ミラー",
+        "コーヒーマシン"
+      ],
+      "features": [
+        "ImagePad",
+        "どこでもアニメーションシステム",
+        "Join Log",
+        "ベッドコライダー",
+        "ペン",
+        "話題サイコロ"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム",
+        "睡眠モード",
+        "地球・太陽の位置調整"
+      ],
+      "visits": null,
+      "favorites": 10104,
+      "publicationDate": "2026-02-23",
+      "updatedDate": "2026-10-14",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_7d9a1215-d009-4ced-bf5c-46a4e253a26e/3/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-15"
+    },
+    {
+      "id": "1622",
+      "worldUrl": "https://vrchat.com/home/world/wrld_236b2144-968f-4d51-863e-a199976d36b9",
+      "name": "Sleepy Garden",
+      "authorName": "˖Vera˖",
+      "authorId": "usr_feb77083-cae2-4e94-ace8-902eec28b5d2",
+      "description": "Sleepy Garden is a calm‚ cozy plant-filled greenhouse with gentle moonlight and relaxing chill rainy night atmosphere․ - Youtube Search - Video player - Pens ⁄ QVPen - Mirrors - Darkmode and moreǃ - VRC Light Volumes",
+      "capacity": "80",
+      "recommendedCapacity": "40",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "ガラスドームハウス（居室 約44.5畳（72.25㎡）／天井高 約6.40m・実測目安）",
+      "layoutCategory": "ガラスドームハウス",
+      "moods": [
+        "森",
+        "ナチュラル",
+        "ガラス温室",
+        "キャンドルの灯り"
+      ],
+      "facilities": [
+        "ベッド",
+        "本棚",
+        "VIPルーム"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
+        "家具コライダー"
+      ],
+      "gimmicks": [
+        "環境音切替",
+        "パーティクル切替",
+        "軽量モード切替",
+        "ゴッドレイ切替",
+        "照明ON/OFF"
+      ],
+      "visits": null,
+      "favorites": 8811,
+      "publicationDate": "2025-11-14",
+      "updatedDate": "2026-08-02",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_27acac3f-6933-472d-865c-d8e913ca9c32/3/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-15"
+    },
+    {
+      "id": "1675",
+      "worldUrl": "https://vrchat.com/home/world/wrld_afb19c9e-9e32-4d4e-8940-58afa74d1536",
+      "name": "夏時雨",
+      "authorName": "鬼くらげ【きくらげ】",
+      "authorId": "usr_291f310d-aad3-4590-87ae-9ea49afa30d3",
+      "description": "夏の空にふと訪れる、短く儚い雨「夏時雨」。雨の音聞きながらゆったりと過ごせるQuest対応のホームワールドです。＂夏時雨＂ is a short‚ fleeting rain that suddenly appears in the summer sky․ This is a home world where you can relax while listening to the sound of the rain․",
+      "capacity": "32",
+      "recommendedCapacity": "16",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "3LDK+庭（リビングダイニング 約18.6畳（30.24㎡）／寝室 約6.2畳（10.06㎡）／書斎 約2.3畳（3.88㎡）／喫煙室 約2.7畳（4.42㎡）／庭 約8.9畳（14.44㎡）／天井高 約2.40m・実測目安）",
+      "layoutCategory": "3LDK+庭",
+      "moods": [
+        "モダン",
+        "雨",
+        "夜景"
+      ],
+      "facilities": [
+        "ソファ",
+        "キッチン",
+        "トイレ",
+        "洗面所",
+        "浴室",
+        "ベッド",
+        "デスク",
+        "喫煙所"
+      ],
+      "features": [
+        "ペン",
+        "ImagePad",
+        "Join Log",
+        "どこでもアニメーションシステム",
+        "ベッドコライダー",
+        "家具コライダー",
+        "動画プレイヤー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "環境音切替",
+        "天候切替",
+        "飲食物を持てる",
+        "ドア開閉",
+        "シャワー・水"
+      ],
+      "visits": null,
+      "favorites": 8567,
+      "publicationDate": "2025-05-30",
+      "updatedDate": "2026-07-01",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_6d0c0ce2-9cb3-4737-8b38-fd84adb0dab5/5/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-15"
     },
     {
       "id": "1685",
