@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:30:29+00:00",
+  "generatedAt": "2026-12-16T00:46:59+00:00",
   "count": 31,
   "listings": [
     {
@@ -515,8 +515,8 @@
       "authorName": "こねこのるぅ_ライブレポーター",
       "authorId": "usr_7154f1fe-c440-4974-b8e3-dd098ea6dfc8",
       "description": "［Quest対応・V睡ワールド］ ふっくらベッドと、自販機フードと、エモい屋上。［Recommended for sleeping․］ ｜ベッドコライダー｜音声減衰システム｜ナイトモード｜QVペン｜全面ミラー｜ハンドメニュー｜imagePad｜iwasync3｜＊設置物以外はunityのcubeで作られています＊",
-      "capacity": "40",
-      "recommendedCapacity": "20",
+      "capacity": "20",
+      "recommendedCapacity": "5",
       "platform": [
         "Quest",
         "PC"
@@ -549,8 +549,8 @@
         "照明ON/OFF",
         "睡眠モード"
       ],
-      "visits": null,
-      "favorites": 8654,
+      "visits": 239570,
+      "favorites": 8623,
       "publicationDate": "2023-03-19",
       "updatedDate": "2026-06-25",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_b2ebf5d4-7d07-445f-8394-ef2704563f6c/8/256",
@@ -871,8 +871,8 @@
       "name": "美味しいごはんをみんなで食べたい！",
       "authorName": "Fukazawa",
       "authorId": "usr_06d3df67-c1cd-4d1b-8608-72d3baee874c",
-      "description": "せめてご飯を食べている時くらいは救われている状態であってほしいものです。",
-      "capacity": "40",
+      "description": "初めて作ったチルワールドです！頑張って作ったのでよろしくお願いします！",
+      "capacity": "20",
       "recommendedCapacity": "20",
       "platform": [
         "PC"
@@ -905,10 +905,10 @@
         "季節演出",
         "防音室"
       ],
-      "visits": null,
-      "favorites": 7149,
+      "visits": 126939,
+      "favorites": 7187,
       "publicationDate": "2024-12-02",
-      "updatedDate": "2026-10-04",
+      "updatedDate": "2026-10-18",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_7b9fb4c3-7ea8-4384-877e-287f6ff774e7/23/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
@@ -922,12 +922,11 @@
       "authorName": "真菰あんこ",
       "authorId": "usr_9782540b-dc82-4608-b2b2-3f5a574b55e8",
       "description": "少人数での雑談や小休憩、睡眠に。",
-      "capacity": "8",
+      "capacity": "4",
       "recommendedCapacity": "4",
       "platform": [
         "Quest",
-        "PC",
-        "iOS"
+        "PC"
       ],
       "layoutType": "1K（部屋 約7.6畳（12.38㎡）／天井高 約2.70m・実測目安）",
       "layoutCategory": "1K",
@@ -958,8 +957,8 @@
         "環境音切替",
         "飲食物を持てる"
       ],
-      "visits": null,
-      "favorites": 6568,
+      "visits": 329367,
+      "favorites": 6639,
       "publicationDate": "2025-07-15",
       "updatedDate": "2026-07-02",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_0d4a5208-cd4d-4fc5-92bc-e2712f231870/3/256",
@@ -975,7 +974,7 @@
       "authorName": "おとりとり",
       "authorId": "usr_462b51c5-9487-4fe4-a52f-e22409990bf2",
       "description": "ちいさな夜の隠れ家",
-      "capacity": "16",
+      "capacity": "8",
       "recommendedCapacity": "8",
       "platform": [
         "Quest",
@@ -1007,8 +1006,8 @@
         "環境音切替",
         "Post Processing切替"
       ],
-      "visits": null,
-      "favorites": 3988,
+      "visits": 249972,
+      "favorites": 3926,
       "publicationDate": "2026-06-26",
       "updatedDate": "2026-06-28",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_8f0990ad-739c-4100-9456-a58fbaf2e72c/2/256",
@@ -1024,8 +1023,8 @@
       "authorName": "しおん-Xion-",
       "authorId": "usr_45d12a60-0040-46b9-b1c5-a91666f366e5",
       "description": "和モダンの小さなお部屋。冷たいスイカを食べながら作業等にご活用してください。 ひざ掛け ⁄ フィギュアギミック ⁄ YamaPlayer ⁄ QVpen ⁄ 雨音 ⁄ V睡ギミック 2026․09․29友人達からの要望でベッドにトップミラーを追加しました。",
-      "capacity": "16",
-      "recommendedCapacity": "8",
+      "capacity": "8",
+      "recommendedCapacity": "5",
       "platform": [
         "PC"
       ],
@@ -1052,8 +1051,8 @@
         "Post Processing切替",
         "睡眠モード"
       ],
-      "visits": null,
-      "favorites": 2667,
+      "visits": 149905,
+      "favorites": 2679,
       "publicationDate": "2026-09-22",
       "updatedDate": "2026-09-29",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_1bf1cfd5-ed91-4ae4-b076-5b783f78d7e4/2/256",
@@ -1069,7 +1068,7 @@
       "authorName": "お茶-Ocha",
       "authorId": "usr_c188d4bd-8760-486d-9d6b-1cfd259af299",
       "description": "犬と過ごす、何でもない幸せ。 Find joy in the little moments with dogs․ 古民家で犬を撫でたり、ボールで遊んだり、おやつをあげたり。一緒に添い寝もできる、のんびりしたふれあいワールドです。 Pet the dogs‚ play fetch‚ give them treats‚ or curl up beside them for a nap in a cozy traditional Japanese home․ ひとりでも、フレンドとでも。好きなだけ、ゆっくりしていってね。 Come on your own or with friends․ Stay and relax as long as you like․",
-      "capacity": "32",
+      "capacity": "16",
       "recommendedCapacity": "16",
       "platform": [
         "Quest",
@@ -1101,12 +1100,12 @@
         "季節演出",
         "ドア開閉"
       ],
-      "visits": null,
-      "favorites": 17216,
+      "visits": 465360,
+      "favorites": 20776,
       "publicationDate": "2026-09-18",
-      "updatedDate": "2026-09-22",
-      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_345cd686-1f94-4ecd-982f-d7bcd542da3a/3/256",
-      "youtubePreviewUrl": "",
+      "updatedDate": "2026-12-12",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_345cd686-1f94-4ecd-982f-d7bcd542da3a/5/256",
+      "youtubePreviewUrl": "https://www.youtube.com/watch?v=luTMMvk5uUE",
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": ""
@@ -1118,8 +1117,8 @@
       "authorName": "なごなご",
       "authorId": "usr_b91afdad-1b9e-4beb-a797-a429b4eeb916",
       "description": "これはロールプレイ用のジョークワールドです。 ワールドにはホテルの一室と、一人暮らしの部屋があるだけ。 連絡が取れなくなったお砂糖から突然届いた一通のビデオレター そこには貴方の信じられない物が映っているかもしれない・・・。 センシティブな物は置いてませんが、脳が破壊されるかもしれません This is a joke world intended for roleplay․ The world consists of nothing but a single hotel room and a solo apartment․ A sudden video message arrives from your VR partner （Osatou） who had cut off all contact․ It might show something you simply cannot believe․․․ There is no explicit content here‚ but it might just destroy your mind․",
-      "capacity": "64",
-      "recommendedCapacity": "32",
+      "capacity": "32",
+      "recommendedCapacity": "16",
       "platform": [
         "Quest",
         "PC"
@@ -1159,8 +1158,8 @@
         "BGM切替",
         "Post Processing切替"
       ],
-      "visits": null,
-      "favorites": 11082,
+      "visits": 156582,
+      "favorites": 11456,
       "publicationDate": "2025-01-13",
       "updatedDate": "2026-08-03",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_282062f9-9160-49c4-b1e6-ef7362078417/4/256",
@@ -1176,8 +1175,8 @@
       "authorName": "Ameuma773",
       "authorId": "usr_74bea4af-ff15-4f1b-9d60-50d8eb8cd789",
       "description": "母なる地球を眺めて雑談とV睡を。地球と太陽を自由に操作できるギミックもあります。Gaze at Mother Earth while chatting and sleeping․ There's also a gimmick that lets you freely manipulate the Earth and Sun․ 2026⁄10⁄14 お気に入り数10‚000達成！ありがとうございます！",
-      "capacity": "64",
-      "recommendedCapacity": "32",
+      "capacity": "32",
+      "recommendedCapacity": "16",
       "platform": [
         "Quest",
         "PC"
@@ -1207,8 +1206,8 @@
         "睡眠モード",
         "地球・太陽の位置調整"
       ],
-      "visits": null,
-      "favorites": 10104,
+      "visits": 605112,
+      "favorites": 10314,
       "publicationDate": "2026-02-23",
       "updatedDate": "2026-10-14",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_7d9a1215-d009-4ced-bf5c-46a4e253a26e/3/256",
@@ -1224,8 +1223,8 @@
       "authorName": "˖Vera˖",
       "authorId": "usr_feb77083-cae2-4e94-ace8-902eec28b5d2",
       "description": "Sleepy Garden is a calm‚ cozy plant-filled greenhouse with gentle moonlight and relaxing chill rainy night atmosphere․ - Youtube Search - Video player - Pens ⁄ QVPen - Mirrors - Darkmode and moreǃ - VRC Light Volumes",
-      "capacity": "80",
-      "recommendedCapacity": "40",
+      "capacity": "40",
+      "recommendedCapacity": "8",
       "platform": [
         "Quest",
         "iOS",
@@ -1256,8 +1255,8 @@
         "ゴッドレイ切替",
         "照明ON/OFF"
       ],
-      "visits": null,
-      "favorites": 8811,
+      "visits": 268458,
+      "favorites": 8953,
       "publicationDate": "2025-11-14",
       "updatedDate": "2026-08-02",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_27acac3f-6933-472d-865c-d8e913ca9c32/3/256",
@@ -1273,7 +1272,7 @@
       "authorName": "鬼くらげ【きくらげ】",
       "authorId": "usr_291f310d-aad3-4590-87ae-9ea49afa30d3",
       "description": "夏の空にふと訪れる、短く儚い雨「夏時雨」。雨の音聞きながらゆったりと過ごせるQuest対応のホームワールドです。＂夏時雨＂ is a short‚ fleeting rain that suddenly appears in the summer sky․ This is a home world where you can relax while listening to the sound of the rain․",
-      "capacity": "32",
+      "capacity": "16",
       "recommendedCapacity": "16",
       "platform": [
         "Quest",
@@ -1313,8 +1312,8 @@
         "ドア開閉",
         "シャワー・水"
       ],
-      "visits": null,
-      "favorites": 8567,
+      "visits": 498054,
+      "favorites": 8586,
       "publicationDate": "2025-05-30",
       "updatedDate": "2026-07-01",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_6d0c0ce2-9cb3-4737-8b38-fd84adb0dab5/5/256",
@@ -1330,7 +1329,7 @@
       "authorName": "高宮遠子",
       "authorId": "usr_eae805fe-6f52-4427-bd4a-6413ccdb8805",
       "description": "小さな暗めのセーフルーム。2人まで入れる。 設備もスペースも限られているが、十分休むことは出来るだろう。 ⁄⁄⁄ VizVid、QvPen、ベッドミラー、ナイトモード、目覚まし機能、食事、お風呂もシャワーも。 ⁄ 3⁄6⁄26：お部屋を模様替え。だいぶ変わった。 ⁄ 3⁄14⁄26：安全対策を導入。荒らしよ滅びろ。 ⁄ 7⁄27⁄26：LTCGI Lets gooooooooooooo ⁄⁄⁄ Troublesome users have been world-banned․",
-      "capacity": "4",
+      "capacity": "2",
       "recommendedCapacity": "2",
       "platform": [
         "PC"
@@ -1368,10 +1367,10 @@
         "カーテン開閉",
         "睡眠モード"
       ],
-      "visits": null,
-      "favorites": 1083,
+      "visits": 87311,
+      "favorites": 1101,
       "publicationDate": "2025-10-05",
-      "updatedDate": "2026-11-11",
+      "updatedDate": "2026-12-07",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9a1cf817-e955-475d-9b5f-cd9ed7c86a51/5/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
@@ -1385,8 +1384,8 @@
       "authorName": "猫宮くるみ",
       "authorId": "usr_87d75af7-7c83-4a95-9d5f-98c8735d9923",
       "description": "雨音を聞きながらゆったり過ごせる睡眠ワールドです。VRでは左トリガーを素早く2回押すとメニューを表示できます。｜耳かき｜調整可能な天井スクリーン｜どこでもアニメーション｜imagePad｜FlipCamera｜【11⁄4 雨音・入退出音に音量スライダーと自動セーブ機能を追加 ⁄ サブスクリーンにフレームを追加 ⁄ サブスクリーンON時にメインを自動非表示 ⁄ ナイトモードを統合 ⁄ 2つのメニューの開閉タイミングを統一】",
-      "capacity": "32",
-      "recommendedCapacity": "16",
+      "capacity": "16",
+      "recommendedCapacity": "3",
       "platform": [
         "Quest",
         "iOS",
@@ -1420,8 +1419,8 @@
         "天候切替",
         "ミラー切替"
       ],
-      "visits": null,
-      "favorites": 8322,
+      "visits": 1023376,
+      "favorites": 8467,
       "publicationDate": "2025-05-26",
       "updatedDate": "2026-11-05",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_a2c39ed7-069b-43f0-bbda-4a638e25a5fc/15/256",
@@ -1437,8 +1436,8 @@
       "authorName": "Nyardayo",
       "authorId": "usr_cdbbf21c-b0b6-4a8c-affc-4966a9573aa2",
       "description": "【Thank you 340000Visits！】天蓋の中で穏やかな夢を。 ｜QVPen ⁄ ミラー ⁄ YamaPlayer ⁄ Bedgimmick ⁄ TIMQM ⁄ RejoinToBed ⁄ Flipcamera ⁄ 添い寝防止コライダー⁄入口左˸UIOffSwitch ⁄ プレイヤー横˸GoOutsideSwitch⁄Teleport to BedSwitch",
-      "capacity": "30",
-      "recommendedCapacity": "15",
+      "capacity": "15",
+      "recommendedCapacity": "12",
       "platform": [
         "Quest",
         "iOS",
@@ -1468,8 +1467,8 @@
         "テレポート",
         "ベッドバリア切替"
       ],
-      "visits": null,
-      "favorites": 6310,
+      "visits": 402099,
+      "favorites": 6299,
       "publicationDate": "2026-05-24",
       "updatedDate": "2026-11-04",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_b48b9ac1-a157-41c9-a5ea-959a83095891/3/256",
