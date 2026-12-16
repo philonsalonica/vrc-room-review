@@ -50,6 +50,38 @@
     "caption": "トイレ"
    }
   ],
+  "wrld_0a523303-f5d4-48a9-8443-7a3036d88e1d": [
+   {
+    "src": "shots/wrld_0a523303-f5d4-48a9-8443-7a3036d88e1d/c8a9b4677157.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビングダイニング"
+   },
+   {
+    "src": "shots/wrld_0a523303-f5d4-48a9-8443-7a3036d88e1d/0639d93d7ff5.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "バスルーム"
+   },
+   {
+    "src": "shots/wrld_0a523303-f5d4-48a9-8443-7a3036d88e1d/3be8bc27476f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "玄関"
+   },
+   {
+    "src": "shots/wrld_0a523303-f5d4-48a9-8443-7a3036d88e1d/289e055abc8c.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_0a523303-f5d4-48a9-8443-7a3036d88e1d/95ed0693db20.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "風景切替ボタン(ヘルメット)"
+   }
+  ],
   "wrld_0c4289fb-1396-42f1-9308-f756239d6604": [
    {
     "src": "shots/wrld_0c4289fb-1396-42f1-9308-f756239d6604/1f251af5a23a.webp",
@@ -342,6 +374,50 @@
     "caption": ""
    }
   ],
+  "wrld_3e0903d9-7572-4530-a96c-cea251992062": [
+   {
+    "src": "shots/wrld_3e0903d9-7572-4530-a96c-cea251992062/225366346717.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ダイニング"
+   },
+   {
+    "src": "shots/wrld_3e0903d9-7572-4530-a96c-cea251992062/5defd5ec3b9d.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_3e0903d9-7572-4530-a96c-cea251992062/55c93341dee4.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_3e0903d9-7572-4530-a96c-cea251992062/17570fa5a06d.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "キッチン"
+   },
+   {
+    "src": "shots/wrld_3e0903d9-7572-4530-a96c-cea251992062/415a8ecb1828.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "洗面所"
+   },
+   {
+    "src": "shots/wrld_3e0903d9-7572-4530-a96c-cea251992062/9af3cd47b5d4.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "浴室"
+   },
+   {
+    "src": "shots/wrld_3e0903d9-7572-4530-a96c-cea251992062/8cc1ae970eea.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "庭"
+   }
+  ],
   "wrld_43392535-441c-4452-bf44-59aaaee1522a": [
    {
     "src": "shots/wrld_43392535-441c-4452-bf44-59aaaee1522a/35ff9d53f3e7.webp",
@@ -566,6 +642,38 @@
     "w": 1280,
     "h": 720,
     "caption": "雨音切替(ペットボトル)"
+   }
+  ],
+  "wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44": [
+   {
+    "src": "shots/wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44/f5693ff78d31.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ロビー"
+   },
+   {
+    "src": "shots/wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44/dd47676ff1c5.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "館内案内図"
+   },
+   {
+    "src": "shots/wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44/004f71e156cf.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "バー"
+   },
+   {
+    "src": "shots/wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44/d10e98deede2.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44/3e0b29d9308d.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "居室"
    }
   ],
   "wrld_8404dc1a-a273-42f5-b998-25785ee1edee": [
@@ -1224,6 +1332,32 @@
     "w": 1280,
     "h": 720,
     "caption": "ウッドデッキ"
+   }
+  ],
+  "wrld_ff5f8330-3bab-49ac-8c41-10175a929295": [
+   {
+    "src": "shots/wrld_ff5f8330-3bab-49ac-8c41-10175a929295/07cc2f270b65.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_ff5f8330-3bab-49ac-8c41-10175a929295/f43ffaf2dbc6.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_ff5f8330-3bab-49ac-8c41-10175a929295/db1221ebbbdc.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_ff5f8330-3bab-49ac-8c41-10175a929295/98b01e9a1ff3.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
    }
   ]
  }
