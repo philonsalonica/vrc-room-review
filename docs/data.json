@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:17:34+00:00",
+  "generatedAt": "2026-12-17T00:39:02+00:00",
   "count": 35,
   "listings": [
     {
@@ -63,13 +63,12 @@
       "name": "ATTO HOME -Usual-",
       "authorName": "Atto_あっと",
       "authorId": "usr_05ee8a3c-67c8-4bb7-ac3d-2886e7f53ffe",
-      "description": "いつものお家（夏） 設定から外に雨を降らせたりもできるぞ！ケーキとクラッカーもあるからお祝いにも！！",
-      "capacity": "64",
-      "recommendedCapacity": "32",
+      "description": "いつものお家（冬） 設定から外に雨を降らせたりもできるぞ！ケーキとクラッカーもあるからお祝いにも！！",
+      "capacity": "32",
+      "recommendedCapacity": "16",
       "platform": [
         "Quest",
-        "PC",
-        "iOS"
+        "PC"
       ],
       "layoutType": "1LDK（リビングダイニング 約14.5畳（23.5㎡）／キッチン 約5.6畳（9.1㎡）／寝室 約5.9畳（9.62㎡）／天井高 約2.50m・実測目安）",
       "layoutCategory": "1LDK",
@@ -116,11 +115,11 @@
         "ミラー切替",
         "監視カメラ"
       ],
-      "visits": null,
-      "favorites": 54726,
+      "visits": 3436615,
+      "favorites": 54819,
       "publicationDate": "2021-03-07",
-      "updatedDate": "2026-07-14",
-      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_d06d4c5c-b314-497d-b97f-bb4d930d58e0/24/256",
+      "updatedDate": "2026-12-02",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_d06d4c5c-b314-497d-b97f-bb4d930d58e0/26/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
       "status": "調査済",
@@ -634,9 +633,9 @@
       "name": "すやるーむ - SuyaRoom",
       "authorName": "猫宮くるみ",
       "authorId": "usr_87d75af7-7c83-4a95-9d5f-98c8735d9923",
-      "description": "少人数向けの睡眠ワールドです。 ｜YamaPlayer｜QvPen｜imagePad｜VRC Light Volumes｜FlipCamera｜ 耳かき｜アラーム｜どこでもアニメーションシステム｜【7⁄14 おやすみ伝言板を追加しました。】",
-      "capacity": "32",
-      "recommendedCapacity": "16",
+      "description": "少人数でゆったり過ごせる睡眠ワールドです。｜雨音｜耳かき｜調整可能な天井スクリーン｜どこでもアニメーション｜会話サイコロ｜おやすみ伝言板｜imagePad｜FlipCamera｜【11⁄06 Android版のガラス表示を修正 ⁄ 天井スクリーンON時にメインを自動非表示 ⁄ 雨音の音量設定に自動保存機能を追加 ⁄ 2つのメニューの開閉タイミングを統一 ⁄ 天井スクリーンにフレームを追加】",
+      "capacity": "16",
+      "recommendedCapacity": "3",
       "platform": [
         "Quest",
         "iOS",
@@ -673,10 +672,10 @@
         "カーテン開閉",
         "耳かき"
       ],
-      "visits": null,
-      "favorites": 7998,
+      "visits": 883253,
+      "favorites": 8215,
       "publicationDate": "2025-01-15",
-      "updatedDate": "2026-07-31",
+      "updatedDate": "2026-11-06",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_2947d88b-7d46-4d1c-9732-81668b5e7beb/13/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
@@ -996,8 +995,8 @@
       "authorName": "Stylish＠Ship2",
       "authorId": "usr_8f44958d-2d70-47e5-b1a0-67f09f5ac378",
       "description": "Welcome‚ please enjoy your stay․ 動画視聴やV睡向けの海中ワールドです。2Fはバーと団欒室、3Fは防音の個室でRBSを設えています。奥の2部屋は鍵付きですが、インキー対策はないので退室の際はご注意ください。【VRChat向けワールド】 Private Submarine ⁄ PatchRoom",
-      "capacity": "80",
-      "recommendedCapacity": "40",
+      "capacity": "40",
+      "recommendedCapacity": "35",
       "platform": [
         "Quest",
         "iOS",
@@ -1037,10 +1036,10 @@
         "Post Processing切替",
         "飲食物を持てる"
       ],
-      "visits": null,
-      "favorites": 7802,
+      "visits": 166061,
+      "favorites": 8014,
       "publicationDate": "2025-08-18",
-      "updatedDate": "2026-10-05",
+      "updatedDate": "2026-12-16",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9065511d-5f88-460e-b85b-0f83867a7365/5/256",
       "youtubePreviewUrl": "",
       "reviewVideoUrl": "",
@@ -1566,8 +1565,8 @@
       "authorName": "Mythrilight",
       "authorId": "usr_991716ed-cb81-40fc-ab38-2dee55968307",
       "description": "宇宙のお部屋です",
-      "capacity": "40",
-      "recommendedCapacity": "20",
+      "capacity": "20",
+      "recommendedCapacity": "15",
       "platform": [
         "Quest",
         "PC"
@@ -1607,8 +1606,8 @@
         "照明ON/OFF",
         "天候切替"
       ],
-      "visits": null,
-      "favorites": 8476,
+      "visits": 408357,
+      "favorites": 8414,
       "publicationDate": "2024-02-13",
       "updatedDate": "2026-10-07",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_347cc7c0-9299-4abd-95e8-42750e836767/4/256",
@@ -1752,8 +1751,8 @@
         "ミラー切替",
         "防音室"
       ],
-      "visits": 243646,
-      "favorites": 4142,
+      "visits": 247617,
+      "favorites": 4157,
       "publicationDate": "2024-06-29",
       "updatedDate": "2025-10-25",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_cb1b2277-2e3c-405c-8ce7-09ace0146ade/5/256",
@@ -1769,8 +1768,8 @@
       "authorName": "tp․jp",
       "authorId": "usr_7c8bb357-2dbf-44b8-a8f6-747ee1b7efae",
       "description": "月夜の森の中のアパートの一室です。基本的な機能のほかにベッドルームやバスルームがあり、V睡システムを備えています。誕生日モードも備えていますので、フレンドのお祝いをする事ができます。緑色の空間でお楽しみください。This is a room in an apartment located in a moonlit forest․ In addition to basic amenities‚ it has a bedroom and a bathroom‚ equipped with the V-sleep system․ It also comes with a birthday mode‚ so you can celebrate your friend's special day․ Enjoy the green spaceǃ",
-      "capacity": "64",
-      "recommendedCapacity": "32",
+      "capacity": "32",
+      "recommendedCapacity": "16",
       "platform": [
         "Quest",
         "PC"
@@ -1808,8 +1807,8 @@
         "誕生日モード",
         "ミラー切替"
       ],
-      "visits": 360826,
-      "favorites": 5935,
+      "visits": 361697,
+      "favorites": 5930,
       "publicationDate": "2023-08-07",
       "updatedDate": "2026-12-12",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9b3610b9-785d-443a-987c-af746c980a95/2/256",
