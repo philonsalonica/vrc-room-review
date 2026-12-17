@@ -644,6 +644,26 @@
     "caption": "雨音切替(ペットボトル)"
    }
   ],
+  "wrld_7a107b75-755d-42cd-80d3-b86c5ad1b980": [
+   {
+    "src": "shots/wrld_7a107b75-755d-42cd-80d3-b86c5ad1b980/c8d265838c38.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_7a107b75-755d-42cd-80d3-b86c5ad1b980/4c035941bd3a.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_7a107b75-755d-42cd-80d3-b86c5ad1b980/8f79188f7a74.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   }
+  ],
   "wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44": [
    {
     "src": "shots/wrld_7fc7ed1b-a643-4d23-a985-addad43a7f44/f5693ff78d31.webp",
@@ -722,6 +742,44 @@
     "caption": "寝室"
    }
   ],
+  "wrld_9b986af2-0786-48e7-a08d-157cf428f6ab": [
+   {
+    "src": "shots/wrld_9b986af2-0786-48e7-a08d-157cf428f6ab/53e7bb917209.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_9b986af2-0786-48e7-a08d-157cf428f6ab/71c9fed7f1f5.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "寝室"
+   },
+   {
+    "src": "shots/wrld_9b986af2-0786-48e7-a08d-157cf428f6ab/7abb75fe0a23.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "リビング"
+   },
+   {
+    "src": "shots/wrld_9b986af2-0786-48e7-a08d-157cf428f6ab/8238a7d705df.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ダイニングキッチン"
+   },
+   {
+    "src": "shots/wrld_9b986af2-0786-48e7-a08d-157cf428f6ab/e65bea03327d.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ベランダ"
+   },
+   {
+    "src": "shots/wrld_9b986af2-0786-48e7-a08d-157cf428f6ab/aa1f579a2126.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "屋上"
+   }
+  ],
   "wrld_9c703738-b963-4558-a23c-182f538a7e50": [
    {
     "src": "shots/wrld_9c703738-b963-4558-a23c-182f538a7e50/5394de62e46e.webp",
@@ -770,6 +828,38 @@
     "w": 1280,
     "h": 720,
     "caption": "ベッドメニュー"
+   }
+  ],
+  "wrld_9f13401c-d3f4-4624-a7a9-ca4581aa2c9c": [
+   {
+    "src": "shots/wrld_9f13401c-d3f4-4624-a7a9-ca4581aa2c9c/c0d2c525c0a4.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_9f13401c-d3f4-4624-a7a9-ca4581aa2c9c/3c9e81ac0155.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_9f13401c-d3f4-4624-a7a9-ca4581aa2c9c/b26d3f033d43.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "睡眠モードスイッチ(ランタン)"
+   },
+   {
+    "src": "shots/wrld_9f13401c-d3f4-4624-a7a9-ca4581aa2c9c/a343cadd830f.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": ""
+   },
+   {
+    "src": "shots/wrld_9f13401c-d3f4-4624-a7a9-ca4581aa2c9c/460561a505d0.webp",
+    "w": 1280,
+    "h": 720,
+    "caption": "ImagePadスイッチ(電柱のボックス)"
    }
   ],
   "wrld_a1c1d9a3-d8ea-4852-a8f5-5c72f0b98653": [
