@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:07:50+00:00",
+  "generatedAt": "2026-12-18T00:36:06+00:00",
   "count": 38,
   "listings": [
     {
@@ -1675,7 +1675,7 @@
       "authorName": "こねこのるぅ_ライブレポーター",
       "authorId": "usr_7154f1fe-c440-4974-b8e3-dd098ea6dfc8",
       "description": "【Quest対応・V睡ワールド】一人でのんびりして、ふらっと訪れた人と１：１で話したいときに。【Recommended for sleeping․】 ｜寝袋｜QVペン｜ミラー｜輝度調整｜ナイトモード｜imagePad｜iwasync3｜LoFi_オールディーズラジオ｜＊多人数と接することに疲れた人は、ぜひどうぞ。＊",
-      "capacity": "4",
+      "capacity": "2",
       "recommendedCapacity": "2",
       "platform": [
         "Quest",
@@ -1704,8 +1704,8 @@
         "照明ON/OFF",
         "睡眠モード"
       ],
-      "visits": null,
-      "favorites": 7350,
+      "visits": 191064,
+      "favorites": 7345,
       "publicationDate": "2023-06-07",
       "updatedDate": "2026-06-25",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_ccef8a89-bca4-4cc9-a499-72085a73702b/3/256",
@@ -1721,8 +1721,8 @@
       "authorName": "くろうりぃ",
       "authorId": "usr_7bbaf667-1764-4409-b1f7-dd1fe742faf4",
       "description": "雲海を望む静かなロッジです。寝室の内と外で声が減衰します。This is a quiet lodge overlooking a sea of clouds․ Voices are attenuated between the inside and outside of the bedroom․ ［Gimmick］ YamaPlayer‚ RBS SleepKit 2‚ Visitors Information Board‚ ImagePad‚ FlipCamera‚ QVPen‚ Reversi‚ 透過ミラー‚ イベントカレンダー",
-      "capacity": "32",
-      "recommendedCapacity": "16",
+      "capacity": "16",
+      "recommendedCapacity": "12",
       "platform": [
         "Quest",
         "iOS",
@@ -1761,8 +1761,8 @@
         "環境音切替",
         "ミラー切替"
       ],
-      "visits": null,
-      "favorites": 7311,
+      "visits": 358910,
+      "favorites": 7332,
       "publicationDate": "2026-04-27",
       "updatedDate": "2026-09-04",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_e30f9825-6774-4fca-aa93-fa6aa0ff531a/7/256",
@@ -1778,8 +1778,8 @@
       "authorName": "はるる早苗",
       "authorId": "usr_502842d5-73df-4ca5-af53-1b27c654f923",
       "description": "睡眠部屋です。 v1․6․0 VIPアプデ 好きな画像を貼れるようにǃǃ‚ その他修正｜ world by らずべりー工房（はるる早苗）",
-      "capacity": "64",
-      "recommendedCapacity": "32",
+      "capacity": "32",
+      "recommendedCapacity": "8",
       "platform": [
         "Quest",
         "iOS",
@@ -1811,8 +1811,8 @@
         "アラーム",
         "睡眠モード"
       ],
-      "visits": null,
-      "favorites": 7274,
+      "visits": 650588,
+      "favorites": 7306,
       "publicationDate": "2025-01-19",
       "updatedDate": "2026-08-29",
       "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_9413b4e2-59d6-4a3b-a8ba-a2d7ac801a41/3/256",
