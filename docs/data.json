@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:36:06+00:00",
-  "count": 38,
+  "generatedAt": "2026-12-18T13:52:46+00:00",
+  "count": 41,
   "listings": [
     {
       "id": "5",
@@ -1350,6 +1350,53 @@
       "listedAt": "2026-12-13"
     },
     {
+      "id": "1376",
+      "worldUrl": "https://vrchat.com/home/world/wrld_b6c4c0b5-9638-4d28-937c-07a4e673c376",
+      "name": "moon room",
+      "authorName": "藍月あんこ（AzukiAnko",
+      "authorId": "usr_5094be3c-e3bc-4012-8df6-31e7a0828e69",
+      "description": "moon room。月を見ながらまったりしましょう。寝室もあります。動画プレイヤー、ペンなど揃っていますので、普段使いにもどうぞ。「月がきれいですね」。販売用ワールドのサンプルワールド。 https˸⁄⁄assisst․booth․pm⁄ Let's relax while watching the moon․ There is also a bedroom․ Video player‚ pens‚ etc․ are available for your daily use․ The moon is beautiful․ Sample world for sale․",
+      "capacity": "16",
+      "recommendedCapacity": "8",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1R+ロフト（寝室 約28.3畳（45.89㎡）／リビング 約8.5畳（13.86㎡）／天井高 約3.40m・実測目安）",
+      "layoutCategory": "1R+ロフト",
+      "moods": [
+        "ナチュラル",
+        "星空"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "ロフト",
+        "ミラー"
+      ],
+      "features": [
+        "動画プレイヤー",
+        "ペン",
+        "Join Log"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "睡眠モード",
+        "Post Processing切替",
+        "飲食物を持てる"
+      ],
+      "visits": null,
+      "favorites": 973,
+      "publicationDate": "2024-08-16",
+      "updatedDate": "2026-10-06",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_3a8070fc-971a-45ac-9eca-9ec2f050ac7f/4/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-18"
+    },
+    {
       "id": "1408",
       "worldUrl": "https://vrchat.com/home/world/wrld_8404dc1a-a273-42f5-b998-25785ee1edee",
       "name": "宇宙の寝床 - The Bedroom of the Universe",
@@ -1820,6 +1867,106 @@
       "reviewVideoUrl": "",
       "status": "調査済",
       "listedAt": "2026-12-17"
+    },
+    {
+      "id": "2047",
+      "worldUrl": "https://vrchat.com/home/world/wrld_3be8b2a7-0e03-46ce-b02c-25c96c6ac637",
+      "name": "煙草の煙と雨とキミ",
+      "authorName": "六尾カグヤ",
+      "authorId": "usr_0f166118-2d88-450a-b36c-59f9eb404862",
+      "description": "雨の日、2人きりの煙草の香りが漂う部屋で YamaPlayer ⁄ QVPEN ⁄ mirror ⁄ タバコギミック On a rainy day‚ in a room filled with the scent of cigarettes‚ just the two of us‚ my dear․",
+      "capacity": "4",
+      "recommendedCapacity": "2",
+      "platform": [
+        "Quest",
+        "iOS",
+        "PC"
+      ],
+      "layoutType": "1R+ロフト（居室 約15.8畳（25.74㎡）／天井高 約4.60m・実測目安）",
+      "layoutCategory": "1R+ロフト",
+      "moods": [
+        "夜景",
+        "雨",
+        "モダン"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "テレビ",
+        "ロフト",
+        "デスク",
+        "本棚"
+      ],
+      "features": [
+        "ペン",
+        "Join Log",
+        "動画プレイヤー",
+        "どこでもアニメーションシステム"
+      ],
+      "gimmicks": [
+        "Post Processing切替",
+        "ミラー切替",
+        "座れる"
+      ],
+      "visits": null,
+      "favorites": 7043,
+      "publicationDate": "2026-05-31",
+      "updatedDate": "2026-08-19",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_7ad6963c-c2b1-4dd7-a995-badcac8df090/2/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-18"
+    },
+    {
+      "id": "2078",
+      "worldUrl": "https://vrchat.com/home/world/wrld_5df3703c-a2ad-47f4-a52c-904e40df6ef2",
+      "name": "Reading room Apartment",
+      "authorName": "Nekoro",
+      "authorId": "usr_d4341620-5742-4b2d-92bb-8ffcc4312de7",
+      "description": "読書空間とベッドのある静かな部屋 A quiet room with a reading space and a bed",
+      "capacity": "52",
+      "recommendedCapacity": "26",
+      "platform": [
+        "Quest",
+        "PC"
+      ],
+      "layoutType": "1LDK（寝室 約22.5畳（36.6㎡）／リビング 約73.4畳（118.95㎡）／天井高 約3.95m・実測目安）",
+      "layoutCategory": "1LDK",
+      "moods": [
+        "モダン"
+      ],
+      "facilities": [
+        "ベッド",
+        "ソファ",
+        "本棚",
+        "時計",
+        "浴室",
+        "ミラー",
+        "テレビ",
+        "水槽"
+      ],
+      "features": [
+        "ペン",
+        "Join Log",
+        "動画プレイヤー",
+        "家具コライダー"
+      ],
+      "gimmicks": [
+        "ミラー切替",
+        "アラーム",
+        "飲食物を持てる",
+        "シャワー・水"
+      ],
+      "visits": null,
+      "favorites": 6942,
+      "publicationDate": "2020-05-03",
+      "updatedDate": "2026-10-03",
+      "thumbnailUrl": "https://api.vrchat.cloud/api/1/image/file_23e948a7-cd14-4593-89ad-c2bf0c80c063/8/256",
+      "youtubePreviewUrl": "",
+      "reviewVideoUrl": "",
+      "status": "調査済",
+      "listedAt": "2026-12-18"
     },
     {
       "id": "2317",
